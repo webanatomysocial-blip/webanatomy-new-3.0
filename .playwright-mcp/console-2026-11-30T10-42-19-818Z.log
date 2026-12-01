@@ -1,0 +1,26 @@
+[    2497ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    2585ms] [LOG] [HMR] connected @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3740ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3741ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3741ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3742ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3742ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3743ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3743ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3743ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3744ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3744ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3745ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3745ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3745ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3746ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3746ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3776ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3776ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[    3995ms] [ERROR] Failed to load resource: net::ERR_CERT_AUTHORITY_INVALID @ https://187.127.182.107/api/posts.php?type=blog:1
+[    6996ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/not-found.css?v=1796035339938 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:1
+[    6996ms] [WARNING] The resource http://localhost:3000/_next/static/media/cc27cf3ff100ea21-s.p.ttf?v=1796035339938 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:1
+[   11856ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/not-found.css?v=1796035339938 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:1
+[   11856ms] [WARNING] The resource http://localhost:3000/_next/static/media/cc27cf3ff100ea21-s.p.ttf?v=1796035339938 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:1
+[   13010ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28
+[   13010ms] [WARNING] Invalid scope @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/next-devtools/shared/forward-logs-shared.js:28

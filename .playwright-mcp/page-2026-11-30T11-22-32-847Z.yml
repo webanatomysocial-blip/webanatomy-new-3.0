@@ -1,0 +1,573 @@
+- generic [active] [ref=f219e1]:
+  - banner [ref=f219e2]:
+    - link [ref=f219e3] [cursor=pointer]:
+      - /url: /
+      - img "Web Anatomy Logo" [ref=f219e4]
+    - button "Open Menu" [ref=f219e5] [cursor=pointer]
+  - main [ref=f219e10]:
+    - generic [ref=f219e13]:
+      - paragraph [ref=f219e14]: NRE INDUSTRIES LLP // PEB + INDUSTRIAL STORAGE
+      - heading "Driving Business Growth. Delivering ₹4 Crore in Revenue." [level=1] [ref=f219e15]
+      - paragraph [ref=f219e16]: A focused digital growth system built around real project requirements—across paid media, search and social.
+    - generic [ref=f219e18]:
+      - complementary [ref=f219e19]:
+        - paragraph [ref=f219e20]: Services Provided
+        - generic [ref=f219e21]:
+          - generic [ref=f219e22]: Meta Ads
+          - generic [ref=f219e23]: Google Ads
+          - generic [ref=f219e24]: SEO
+          - generic [ref=f219e25]: Organic Social Media
+      - generic [ref=f219e26]:
+        - heading "From Zero Paid Advertising to Generating ₹4 Crore in Storage Tank Revenue" [level=2] [ref=f219e27]
+        - paragraph [ref=f219e28]: Established in 1997, NRE Industries LLP has built its expertise across engineering, manufacturing and industrial infrastructure. It offers Pre-Engineered Building (PEB) structures, Civil Infrastructure, Heavy Structural Steel and Underground fuel storage tank solutions.
+        - generic [ref=f219e29]:
+          - generic [ref=f219e30]:
+            - term [ref=f219e31]: Industry
+            - definition [ref=f219e32]: Industrial Infrastructure & Construction
+          - generic [ref=f219e33]:
+            - term [ref=f219e34]: Services
+            - definition [ref=f219e35]: Pre-Engineered Building (PEB) Structures & Underground Fuel Storage Tanks
+        - link "View Live Site →" [ref=f219e36] [cursor=pointer]:
+          - /url: https://nreindustries.com/
+    - generic [ref=f219e37]:
+      - iframe [ref=f219e38]:
+        - generic [ref=f221e1]:
+          - generic "YouTube Video Player" [ref=f221e3]
+          - generic [ref=f221e6]:
+            - generic:
+              - generic:
+                - button "Hide player controls" [ref=f221e7] [cursor=pointer]
+                - generic [ref=f221e9]:
+                  - generic [ref=f221e16]:
+                    - generic [ref=f221e17]:
+                      - link "Engineering a Sustainable Tomorrow | NRE Industries" [ref=f221e18] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=mmiRJgR541Y
+                      - link "NRE Industries" [ref=f221e19] [cursor=pointer]:
+                        - /url: /channel/UCqIJFM-uwegJkPO_aRAJamg
+                    - generic [ref=f221e21]:
+                      - button [ref=f221e22] [cursor=pointer]
+                      - generic [ref=f221e24]:
+                        - generic: NRE Industries
+                        - generic: 13 subscribers
+                  - generic [ref=f221e25]:
+                    - generic:
+                      - generic:
+                        - button "Previous video"
+                      - button "Rewind 10 seconds"
+                      - generic:
+                        - button "Play video"
+                      - button "Fast-forward 10 seconds"
+                      - generic:
+                        - button "Next video" [disabled]
+                  - generic [ref=f221e28]:
+                    - button "Copy link" [ref=f221e31] [cursor=pointer]
+                    - link "Watch on YouTube" [ref=f221e42] [cursor=pointer]:
+                      - /url: https://www.youtube.com/watch?v=mmiRJgR541Y
+      - heading "ENGINEERING, PROCUREMENT, CONSTRUCTION." [level=2] [ref=f219e40]: ENGINEERING,PROCUREMENT,CONSTRUCTION.
+    - generic [ref=f219e42]:
+      - generic [ref=f219e43]:
+        - generic [ref=f219e44]:
+          - paragraph [ref=f219e45]: The Challenge
+          - heading "Building A Digital Growth Strategy From Scratch." [level=2] [ref=f219e46]
+        - img "Underground fuel storage tank" [ref=f219e47]
+      - generic [ref=f219e48]:
+        - paragraph [ref=f219e49]: NRE's PEB solutions have also been promoted under the identity PEB PRO by NRE. The digital marketing strategy brought these PEB offerings together with NRE's underground fuel tank business in one coordinated growth effort.
+        - paragraph [ref=f219e50]: At the start of the engagement, there was no established paid advertising strategy or campaign performance history. We had to build the approach from the ground up, understand NRE's business requirements and identify the audiences most likely to have relevant project needs.
+        - paragraph [ref=f219e51]: The central challenge was lead relevance, not simply lead generation. NRE wanted to reach businesses with genuine requirements for large-scale industrial and commercial projects. We addressed this through focused PEB and storage tank campaigns, supported by SEO and organic social media.
+    - generic [ref=f219e53]:
+      - generic [ref=f219e54]:
+        - generic [ref=f219e55]:
+          - generic [ref=f219e56]: 01. PEB STRUCTURES
+          - tablist "PEB phases" [ref=f219e57]:
+            - tab "01 Phase Launching Meta Ads and Understanding the Audience" [selected] [ref=f219e58] [cursor=pointer]:
+              - generic [ref=f219e59]:
+                - text: "01"
+                - generic [ref=f219e60]: Phase
+              - generic [ref=f219e61]: Launching Meta Ads and Understanding the Audience
+            - tab "02 Phase Refining Targeting to Improve Lead Quality" [ref=f219e62] [cursor=pointer]:
+              - generic [ref=f219e63]:
+                - text: "02"
+                - generic [ref=f219e64]: Phase
+              - generic [ref=f219e65]: Refining Targeting to Improve Lead Quality
+            - tab "03 Phase Moving Towards Larger PEB Projects" [ref=f219e66] [cursor=pointer]:
+              - generic [ref=f219e67]:
+                - text: "03"
+                - generic [ref=f219e68]: Phase
+              - generic [ref=f219e69]: Moving Towards Larger PEB Projects
+        - tabpanel [ref=f219e70]:
+          - heading "Building A Qualification-focused Lead Generation Strategy" [level=3] [ref=f219e71]
+          - paragraph [ref=f219e72]: We began with Meta Ads, allocating an initial daily budget of ₹600.
+          - paragraph [ref=f219e73]: The first campaigns used video and single-image creatives to reach C-level executives, structural engineers and professionals interested in construction and development.
+          - paragraph [ref=f219e74]: We introduced Meta instant forms with basic qualification questions to understand incoming project requirements.
+          - paragraph [ref=f219e75]: The campaigns started generating enquiries at an initial cost per lead of approximately ₹176. However, the enquiry data revealed a gap that many prospects were looking for PEB structures below 5,000 sq. ft., which did not align with the preferred project requirements.
+          - paragraph [ref=f219e76]: The initial challenge was not lead generation but lead relevance.
+          - paragraph [ref=f219e77]: This helped us identify that interest-based targeting alone was not enough. We needed to qualify prospects based on their actual project requirements.
+      - generic [ref=f219e78]:
+        - 'heading "Meta Ads Campaign Performance: PEB Structures" [level=3] [ref=f219e79]'
+        - generic [ref=f219e80]:
+          - generic [ref=f219e81]:
+            - generic [ref=f219e82]: Campaign
+            - generic [ref=f219e83]: Leads
+            - generic [ref=f219e84]: Ad Spend
+            - generic [ref=f219e85]: Cost per Lead
+          - generic [ref=f219e86]:
+            - generic [ref=f219e87]: PEB Structures - 16 Feb 2026*
+            - generic [ref=f219e88]: "75"
+            - generic [ref=f219e89]: ₹16,405.85
+            - generic [ref=f219e90]: ₹218.75
+          - generic [ref=f219e91]:
+            - generic [ref=f219e92]: PEB Structures - 16 May 2026
+            - generic [ref=f219e93]: "34"
+            - generic [ref=f219e94]: ₹4,922.65
+            - generic [ref=f219e95]: ₹144.78
+          - generic [ref=f219e96]:
+            - generic [ref=f219e97]: PEB Structures - 30 June 2026
+            - generic [ref=f219e98]: "40"
+            - generic [ref=f219e99]: ₹16,944.39
+            - generic [ref=f219e100]: ₹423.61
+          - generic [ref=f219e101]:
+            - generic [ref=f219e102]: PEB Structures - 10 Aug 2026
+            - generic [ref=f219e103]: "102"
+            - generic [ref=f219e104]: ₹33,105.43
+            - generic [ref=f219e105]: ₹324.56
+          - generic [ref=f219e106]:
+            - generic [ref=f219e107]: Total
+            - generic [ref=f219e108]: "251"
+            - generic [ref=f219e109]: ₹69,078.32
+            - generic [ref=f219e110]: ₹271.23
+        - paragraph [ref=f219e111]: Across the campaigns, the strategy evolved from broad interest-based targeting to more specific project-size qualification. This helped align advertising activity more closely with the PEB requirements NRE wanted to attract.
+      - generic [ref=f219e113]:
+        - 'figure "PEB ad: Need a Reliable Partner for Your Next Industrial Building?" [ref=f219e114]':
+          - 'img "PEB ad: Need a Reliable Partner for Your Next Industrial Building?"'
+        - 'figure "PEB ad: Planning a Steel Building Project?" [ref=f219e115]':
+          - 'img "PEB ad: Planning a Steel Building Project?"'
+        - 'figure "PEB ad: Pre-Engineered Buildings (PEB)" [ref=f219e116]':
+          - 'img "PEB ad: Pre-Engineered Buildings (PEB)"'
+        - 'figure "PEB ad: Need a Reliable Partner for Your Next Industrial Building?" [ref=f219e117]':
+          - 'img "PEB ad: Need a Reliable Partner for Your Next Industrial Building?"'
+        - 'figure "PEB ad: Planning a Steel Building Project?" [ref=f219e118]':
+          - 'img "PEB ad: Planning a Steel Building Project?"'
+        - 'figure "PEB ad: Pre-Engineered Buildings (PEB)" [ref=f219e119]':
+          - 'img "PEB ad: Pre-Engineered Buildings (PEB)"'
+        - 'figure "PEB ad: Need a Reliable Partner for Your Next Industrial Building?" [ref=f219e120]':
+          - 'img "PEB ad: Need a Reliable Partner for Your Next Industrial Building?"'
+        - 'figure "PEB ad: Planning a Steel Building Project?" [ref=f219e121]':
+          - 'img "PEB ad: Planning a Steel Building Project?"'
+        - 'figure "PEB ad: Pre-Engineered Buildings (PEB)" [ref=f219e122]':
+          - 'img "PEB ad: Pre-Engineered Buildings (PEB)"'
+        - 'figure "PEB ad: Need a Reliable Partner for Your Next Industrial Building?" [ref=f219e123]':
+          - 'img "PEB ad: Need a Reliable Partner for Your Next Industrial Building?"'
+        - 'figure "PEB ad: Planning a Steel Building Project?" [ref=f219e124]':
+          - 'img "PEB ad: Planning a Steel Building Project?"'
+        - 'figure "PEB ad: Pre-Engineered Buildings (PEB)" [ref=f219e125]':
+          - 'img "PEB ad: Pre-Engineered Buildings (PEB)"'
+    - generic [ref=f219e127]:
+      - paragraph [ref=f219e128]: 02. Underground Fuel Tanks
+      - generic [ref=f219e129]:
+        - img "Underground fuel storage tank" [ref=f219e130]
+        - heading "Reaching High-value Industrial Requirements" [level=3] [ref=f219e131]
+        - paragraph [ref=f219e132]: "Phase 4: Expanding into Underground Fuel Tank Campaigns"
+        - paragraph [ref=f219e133]: Alongside the PEB campaigns, we developed a separate Meta Ads approach for NRE's Underground Fuel Tank solutions.
+        - paragraph [ref=f219e134]: We started with a daily budget of ₹900, primarily targeting data centres and relevant industrial businesses through detailed audience targeting.
+        - paragraph [ref=f219e135]: The initial campaign promoted 10,000-litre underground fuel tanks. However, incoming enquiries helped us identify a mismatch between the advertised capacity and the requirements businesses were exploring.
+        - paragraph [ref=f219e136]: Based on these insights, we adjusted the campaign communication.
+        - paragraph [ref=f219e137]: We shifted the messaging towards 25,000-litre tanks and subsequently expanded geographical targeting beyond Hyderabad to reach businesses looking for 50,000-litre capacity tanks. This allowed the campaigns to address a wider range of industrial requirements and communicate more relevant product capacities to potential buyers.
+      - generic [ref=f219e138]:
+        - 'heading "Meta Ads Campaign Performance: Underground Fuel Tanks" [level=3] [ref=f219e139]'
+        - generic [ref=f219e140]:
+          - generic [ref=f219e141]:
+            - generic [ref=f219e142]: Campaign
+            - generic [ref=f219e143]: Leads
+            - generic [ref=f219e144]: Ad Spend
+            - generic [ref=f219e145]: Cost per Lead
+          - generic [ref=f219e146]:
+            - generic [ref=f219e147]: Industrial Storage Tanks - 29 June 2026
+            - generic [ref=f219e148]: "80"
+            - generic [ref=f219e149]: ₹27,120.76
+            - generic [ref=f219e150]: ₹339.01
+      - generic [ref=f219e152]:
+        - 'figure "Underground fuel tank ad: The Tank You Choose Today Matters for Years" [ref=f219e153]':
+          - 'img "Underground fuel tank ad: The Tank You Choose Today Matters for Years"'
+        - 'figure "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance" [ref=f219e154]':
+          - 'img "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance"'
+        - 'figure "Underground fuel tank ad: Another Milestone in Industrial Infrastructure" [ref=f219e155]':
+          - 'img "Underground fuel tank ad: Another Milestone in Industrial Infrastructure"'
+        - 'figure "Underground fuel tank ad: The Tank You Choose Today Matters for Years" [ref=f219e156]':
+          - 'img "Underground fuel tank ad: The Tank You Choose Today Matters for Years"'
+        - 'figure "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance" [ref=f219e157]':
+          - 'img "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance"'
+        - 'figure "Underground fuel tank ad: Another Milestone in Industrial Infrastructure" [ref=f219e158]':
+          - 'img "Underground fuel tank ad: Another Milestone in Industrial Infrastructure"'
+        - 'figure "Underground fuel tank ad: The Tank You Choose Today Matters for Years" [ref=f219e159]':
+          - 'img "Underground fuel tank ad: The Tank You Choose Today Matters for Years"'
+        - 'figure "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance" [ref=f219e160]':
+          - 'img "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance"'
+        - 'figure "Underground fuel tank ad: Another Milestone in Industrial Infrastructure" [ref=f219e161]':
+          - 'img "Underground fuel tank ad: Another Milestone in Industrial Infrastructure"'
+        - 'figure "Underground fuel tank ad: The Tank You Choose Today Matters for Years" [ref=f219e162]':
+          - 'img "Underground fuel tank ad: The Tank You Choose Today Matters for Years"'
+        - 'figure "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance" [ref=f219e163]':
+          - 'img "Underground fuel tank ad: The Right Underground Tank Can Save Time, Cost & Future Maintenance"'
+        - 'figure "Underground fuel tank ad: Another Milestone in Industrial Infrastructure" [ref=f219e164]':
+          - 'img "Underground fuel tank ad: Another Milestone in Industrial Infrastructure"'
+    - generic [ref=f219e167]:
+      - 'heading "The Business Outcome: ₹4 Crore in Revenue" [level=2] [ref=f219e169]'
+      - generic [ref=f219e170]:
+        - paragraph [ref=f219e171]: "A significant business outcome emerged from NRE's Underground fuel tank business: a data centre project requiring a double-insulated HSD (High-Speed Diesel) tank generated ₹4 crore in revenue for NRE."
+        - paragraph [ref=f219e172]: The customer's identity is withheld for confidentiality.
+        - paragraph [ref=f219e173]: This outcome highlights the importance of understanding specialised industrial requirements and aligning product communication with the needs of the businesses being targeted.
+    - generic [ref=f219e175]:
+      - paragraph [ref=f219e176]: 03. Google Ads & LinkedIn
+      - heading "Exploring Additional Acquisition Channels" [level=2] [ref=f219e177]
+      - paragraph [ref=f219e178]: Exploring Additional Digital Advertising Opportunities
+      - paragraph [ref=f219e179]: Alongside Meta Ads, we experimented with Google Ads and LinkedIn to evaluate their potential for reaching industrial decision-makers.
+      - paragraph [ref=f219e180]: Our keyword research indicated relatively limited search demand for specialised industrial services. We therefore approached Google Ads as a supporting channel to capture existing search demand, while Meta Ads helped us reach and discover relevant business audiences.
+      - paragraph [ref=f219e181]: For Google Ads, we developed a dedicated, mobile-optimised landing page to provide a more focused experience for potential customers.
+      - generic [ref=f219e182]:
+        - heading "Google Ads Performance" [level=3] [ref=f219e183]
+        - paragraph [ref=f219e184]:
+          - text: During the reported period of
+          - strong [ref=f219e185]: 10 March to 2 November 2026
+          - text: ", the campaigns recorded:"
+        - generic [ref=f219e186]:
+          - generic [ref=f219e187]:
+            - generic [ref=f219e188]: 0.0K
+            - generic [ref=f219e189]: Impressions
+          - generic [ref=f219e190]:
+            - generic [ref=f219e191]:
+              - generic [ref=f219e192]: Impressions over time
+              - generic [ref=f219e193]: Paid search
+            - generic [ref=f219e194]:
+              - generic [ref=f219e195]:
+                - generic [ref=f219e196]: High
+                - generic [ref=f219e197]: Low
+              - generic [ref=f219e198]:
+                - generic [ref=f219e199]:
+                  - generic [ref=f219e208]: Peak
+                  - generic [ref=f219e215]: Peak
+                - generic [ref=f219e218]:
+                  - generic [ref=f219e219]: 10Mar
+                  - generic [ref=f219e220]: 26Mar
+                  - generic [ref=f219e221]: 11Apr
+                  - generic [ref=f219e222]: 27Apr
+                  - generic [ref=f219e223]: 13May
+                  - generic [ref=f219e224]: 29May
+                  - generic [ref=f219e225]: 14Jun
+                  - generic [ref=f219e226]: 30Jun
+                  - generic [ref=f219e227]: 16Jul
+                  - generic [ref=f219e228]: 01Aug
+                  - generic [ref=f219e229]: 17Aug
+                  - generic [ref=f219e230]: 02Sep
+                  - generic [ref=f219e231]: 18Sep
+                  - generic [ref=f219e232]: 04Oct
+                  - generic [ref=f219e233]: 20Oct
+                  - generic [ref=f219e234]: 02Nov
+            - paragraph [ref=f219e235]: Campaign period grouped in ~15-week buckets (exact dates shown).
+        - generic [ref=f219e236]:
+          - generic [ref=f219e237]:
+            - generic [ref=f219e238]: "0"
+            - generic [ref=f219e239]: Clicks
+          - generic [ref=f219e240]:
+            - generic [ref=f219e241]: "0"
+            - generic [ref=f219e242]: Recorded Conversions
+          - generic [ref=f219e243]:
+            - generic [ref=f219e244]: ₹0
+            - generic [ref=f219e246]: average cost per recorded conversion
+        - paragraph [ref=f219e247]:
+          - text: Approximately
+          - strong [ref=f219e248]:
+            - generic [ref=f219e249]: ₹0
+          - text: in Advertising Spend
+      - generic [ref=f219e250]:
+        - paragraph [ref=f219e251]: We also experimented with LinkedIn to reach relevant professional and business audiences.
+        - paragraph [ref=f219e252]: While these platforms provided additional opportunities to connect with potential industrial buyers, their lead-generation outcomes did not meet the expectations set for the campaigns.
+        - paragraph [ref=f219e253]: The results helped us understand the challenges of generating enquiries in a specialised industrial market and where advertising efforts could be better prioritised.
+    - generic [ref=f219e254]:
+      - generic [ref=f219e257]:
+        - generic [ref=f219e258]:
+          - generic [ref=f219e259]: 04. SEO
+          - heading "Strengthening Organic Search Visibility" [level=2] [ref=f219e260]
+          - paragraph [ref=f219e261]: Building a Stronger Presence Across Industrial Search Terms
+        - generic [ref=f219e262]:
+          - paragraph [ref=f219e263]: Alongside paid campaigns, we worked on improving organic search visibility across NRE's business offerings.
+          - paragraph [ref=f219e264]: The SEO strategy included technical optimisation, location-based keyword targeting, commercial landing pages, relevant content development and internal linking.
+          - paragraph [ref=f219e265]: Our keyword focus covered PEB vendors, PEB manufacturers, warehouse construction, design and detailing services, as well as underground fuel storage tanks and diesel storage tank manufacturers.
+          - paragraph [ref=f219e266]: Some PEB-related website and search assets used the PEB PRO by NRE identity during this work. These activities formed part of the broader effort to strengthen the online visibility of NRE's business offerings.
+          - heading "Keyword Ranking Improvements" [level=4] [ref=f219e267]
+          - paragraph [ref=f219e268]: "Keyword tracking recorded improvements across several targeted search terms:"
+      - generic [ref=f219e270]:
+        - generic [ref=f219e271]:
+          - generic [ref=f219e272]: Targeted Keyword
+          - generic [ref=f219e273]: Earlier Position
+          - generic [ref=f219e274]: Recorded Position
+        - generic [ref=f219e275]:
+          - generic [ref=f219e276]: PEB vendors Hyderabad
+          - generic [ref=f219e277]: "26"
+          - generic [ref=f219e278]: "6"
+        - generic [ref=f219e279]:
+          - generic [ref=f219e280]: PEB company in Hyderabad
+          - generic [ref=f219e281]: "35"
+          - generic [ref=f219e282]: "14"
+        - generic [ref=f219e283]:
+          - generic [ref=f219e284]: PEB detailing services Hyderabad
+          - generic [ref=f219e285]: "8"
+          - generic [ref=f219e286]: "6"
+        - generic [ref=f219e287]:
+          - generic [ref=f219e288]: PEB warehouse Andhra Pradesh
+          - generic [ref=f219e289]: Not available
+          - generic [ref=f219e290]: "1"
+        - generic [ref=f219e291]:
+          - generic [ref=f219e292]: Warehouse construction Andhra Pradesh
+          - generic [ref=f219e293]: Not available
+          - generic [ref=f219e294]: "2"
+    - generic [ref=f219e296]:
+      - generic [ref=f219e298]:
+        - 'figure "Search results: PEB for food processing plants in Hyderabad" [ref=f219e299]':
+          - 'img "Search results: PEB for food processing plants in Hyderabad"'
+        - 'figure "Search results: PEB for EV manufacturing" [ref=f219e300]':
+          - 'img "Search results: PEB for EV manufacturing"'
+        - 'figure "Search results: PEB for automobile manufacturing plants" [ref=f219e301]':
+          - 'img "Search results: PEB for automobile manufacturing plants"'
+        - 'figure "Search results: PEB for EV manufacturing (angled view)" [ref=f219e302]':
+          - 'img "Search results: PEB for EV manufacturing (angled view)"'
+        - 'figure "Search results: PEB for food processing plants in Hyderabad" [ref=f219e303]':
+          - 'img "Search results: PEB for food processing plants in Hyderabad"'
+        - 'figure "Search results: PEB for EV manufacturing" [ref=f219e304]':
+          - 'img "Search results: PEB for EV manufacturing"'
+        - 'figure "Search results: PEB for automobile manufacturing plants" [ref=f219e305]':
+          - 'img "Search results: PEB for automobile manufacturing plants"'
+        - 'figure "Search results: PEB for EV manufacturing (angled view)" [ref=f219e306]':
+          - 'img "Search results: PEB for EV manufacturing (angled view)"'
+        - 'figure "Search results: PEB for food processing plants in Hyderabad" [ref=f219e307]':
+          - 'img "Search results: PEB for food processing plants in Hyderabad"'
+        - 'figure "Search results: PEB for EV manufacturing" [ref=f219e308]':
+          - 'img "Search results: PEB for EV manufacturing"'
+        - 'figure "Search results: PEB for automobile manufacturing plants" [ref=f219e309]':
+          - 'img "Search results: PEB for automobile manufacturing plants"'
+        - 'figure "Search results: PEB for EV manufacturing (angled view)" [ref=f219e310]':
+          - 'img "Search results: PEB for EV manufacturing (angled view)"'
+        - 'figure "Search results: PEB for food processing plants in Hyderabad" [ref=f219e311]':
+          - 'img "Search results: PEB for food processing plants in Hyderabad"'
+        - 'figure "Search results: PEB for EV manufacturing" [ref=f219e312]':
+          - 'img "Search results: PEB for EV manufacturing"'
+        - 'figure "Search results: PEB for automobile manufacturing plants" [ref=f219e313]':
+          - 'img "Search results: PEB for automobile manufacturing plants"'
+        - 'figure "Search results: PEB for EV manufacturing (angled view)" [ref=f219e314]':
+          - 'img "Search results: PEB for EV manufacturing (angled view)"'
+      - paragraph [ref=f219e315]: We also worked on search terms related to underground fuel storage tanks and diesel storage tank manufacturers, extending the organic search strategy across the company's service categories.
+      - generic [ref=f219e316]:
+        - generic [ref=f219e317]:
+          - heading "Google Search Console Performance" [level=4] [ref=f219e318]
+          - paragraph [ref=f219e319]: "During the reported period, the website recorded:"
+          - generic [ref=f219e320]:
+            - generic [ref=f219e321]:
+              - generic [ref=f219e326]: 0.0K
+              - generic [ref=f219e328]: Impressions
+            - generic [ref=f219e329]:
+              - generic [ref=f219e334]: "0"
+              - generic [ref=f219e335]: Clicks
+            - generic [ref=f219e336]:
+              - generic [ref=f219e341]: 0.0%
+              - generic [ref=f219e343]: Click-through rate
+            - generic [ref=f219e344]:
+              - generic [ref=f219e348]: "0.0"
+              - generic [ref=f219e349]: Average search position
+        - generic [ref=f219e350]:
+          - heading "Google Analytics 4 Performance" [level=4] [ref=f219e351]
+          - paragraph [ref=f219e352]: "Organic search contributed:"
+          - generic [ref=f219e353]:
+            - generic [ref=f219e354]:
+              - generic [ref=f219e359]: "0"
+              - generic [ref=f219e360]: Sessions
+            - generic [ref=f219e361]:
+              - generic [ref=f219e366]: 0.00%
+              - generic [ref=f219e368]: Of total website visits
+            - generic [ref=f219e369]:
+              - generic [ref=f219e374]: "0"
+              - generic [ref=f219e375]: Engaged sessions
+            - generic [ref=f219e376]:
+              - generic [ref=f219e381]: 0.00%
+              - generic [ref=f219e383]: Engagement rate
+        - generic [ref=f219e386]:
+          - generic [ref=f219e387]: "0"
+          - generic [ref=f219e388]: Seconds average engagement time
+      - paragraph [ref=f219e389]: Organic search became the second-largest source of website traffic, indicating its contribution to search visibility and website discovery
+      - generic [ref=f219e390]:
+        - img "PEB PRO overall SEO growth chart" [ref=f219e392]
+        - generic [ref=f219e393]:
+          - paragraph [ref=f219e394]: "Local rankings:"
+          - img "Hyderabad local rankings geo-grid" [ref=f219e396]
+    - generic [ref=f219e398]:
+      - paragraph [ref=f219e399]: 05. Organic Social Media
+      - heading "Building Visibility And Industry Credibility" [level=2] [ref=f219e400]
+      - paragraph [ref=f219e401]: Turning Engineering Expertise into Consistent Digital Communication
+      - paragraph [ref=f219e402]: For an industrial business, social media provides an opportunity to demonstrate technical capabilities, showcase project experience and communicate credibility to potential buyers.
+      - paragraph [ref=f219e403]: We developed organic content around NRE's industrial projects, PEB applications, manufacturing capabilities, engineering expertise and business updates.
+      - paragraph [ref=f219e404]: The content strategy focused on making the company's work more visible and communicating its capabilities to audiences connected to industrial construction and infrastructure.
+      - heading "Organic Social Media Performance" [level=3] [ref=f219e405]
+      - paragraph [ref=f219e406]:
+        - text: Between
+        - strong [ref=f219e407]:
+          - emphasis [ref=f219e408]: April and September 2026
+        - text: ", NRE's organic social media content recorded:"
+    - generic [ref=f219e410]:
+      - generic [ref=f219e411]:
+        - generic [ref=f219e412]:
+          - generic [ref=f219e413]: 148,059
+          - generic [ref=f219e414]: Views
+        - paragraph [ref=f219e415]:
+          - text: Compared with the previous reporting period, reach increased by
+          - strong [ref=f219e416]: 577.9%
+          - text: and interactions increased by
+          - strong [ref=f219e417]: 211.6%
+          - text: .
+        - paragraph [ref=f219e418]: Content views also increased from 26,250 between September 2025 and March 2026 to 148,059 between April and September 2026.
+      - 'img "Reach growth: plus 577.9 percent" [ref=f219e419]':
+        - generic [ref=f219e422]:
+          - generic [ref=f219e423]: +577.9%
+          - generic [ref=f219e424]: Reach growth
+        - generic: Approximately1,200 interactions
+        - generic: 74,300 peoplereached
+    - generic [ref=f219e425]:
+      - heading "Organic LinkedIn Performance" [level=3] [ref=f219e427]
+      - generic [ref=f219e429]:
+        - paragraph [ref=f219e430]:
+          - text: Between
+          - strong [ref=f219e431]:
+            - emphasis [ref=f219e432]: December 2025 and 14 October 2026
+          - text: ", the LinkedIn presence recorded:"
+        - generic [ref=f219e433]:
+          - generic [ref=f219e434]:
+            - generic [ref=f219e435]: 57,846
+            - generic [ref=f219e436]: Impressions
+          - generic [ref=f219e437]:
+            - generic [ref=f219e438]: "995"
+            - generic [ref=f219e439]: Reactions
+          - generic [ref=f219e440]:
+            - generic [ref=f219e441]: "36"
+            - generic [ref=f219e442]: comments
+          - generic [ref=f219e443]:
+            - generic [ref=f219e444]: "11"
+            - generic [ref=f219e445]: Reposts
+          - generic [ref=f219e446]:
+            - generic [ref=f219e447]: "713"
+            - generic [ref=f219e448]: New followers
+        - generic [ref=f219e449]:
+          - paragraph [ref=f219e450]: Through consistent industry-focused communication, we strengthened NRE's organic visibility among audiences connected to PEB, EPC, structural steel and industrial construction.
+          - paragraph [ref=f219e451]: This provided a consistent platform to showcase engineering capabilities, project experience and business updates to a professional audience.
+    - generic [ref=f219e453]:
+      - paragraph [ref=f219e454]: The Impact
+      - heading "A More Focused Digital Growth Strategy" [level=2] [ref=f219e455]
+      - paragraph [ref=f219e456]: This digital marketing journey brought together paid advertising, SEO and organic social media to strengthen NRE's online presence and generate relevant business enquiries across its key service areas.
+      - generic [ref=f219e457]:
+        - generic [ref=f219e458]:
+          - generic [ref=f219e459]: Performance Metric
+          - generic [ref=f219e460]: Result
+        - generic [ref=f219e461]:
+          - generic [ref=f219e462]: PEB structure leads
+          - generic [ref=f219e463]: "251"
+        - generic [ref=f219e464]:
+          - generic [ref=f219e465]: Underground fuel storage tank leads
+          - generic [ref=f219e466]: "80"
+        - generic [ref=f219e467]:
+          - generic [ref=f219e468]: Total Meta Ads leads
+          - generic [ref=f219e469]: "331"
+        - generic [ref=f219e470]:
+          - generic [ref=f219e471]: Total Meta Ads spend
+          - generic [ref=f219e472]: ₹96,199.08
+        - generic [ref=f219e473]:
+          - generic [ref=f219e474]: Overall Meta Ads cost per lead
+          - generic [ref=f219e475]: ₹271.23
+      - paragraph [ref=f219e476]:
+        - text: The underground fuel tank business also recorded a significant outcome, with a data centre project requiring a double-insulated HSD tank resulting in
+        - strong [ref=f219e477]: ₹4 crore in revenue for NRE.
+      - paragraph [ref=f219e478]: Beyond paid advertising, organic search contributed 1,188 sessions and 30.72% of total website visits during the reported analytics period. Organic social media also recorded 148,059 views between April and September 2026.
+      - paragraph [ref=f219e479]: Together, these activities strengthened NRE's digital presence across its business offerings and provided a more structured approach to reaching relevant industrial audiences.
+    - generic [ref=f219e481]:
+      - generic [ref=f219e482]:
+        - heading "WHAT MADE THE DIFFERENCE?" [level=3] [ref=f219e483]
+        - paragraph [ref=f219e484]: The most important part of the process was understanding why certain enquiries were not progressing.
+        - paragraph [ref=f219e485]: By working closely with NRE's team, we identified gaps in project-size requirements, refined audience targeting, introduced stronger form qualification and adjusted product-specific messaging.
+        - paragraph [ref=f219e486]: "The same learning-led approach informed our work across search and social media. Each channel had a distinct role: paid campaigns generated enquiries, SEO improved organic discoverability, and social media communicated the company's capabilities and project experience."
+        - paragraph [ref=f219e487]: The result was a more focused digital marketing approach built around real business requirements.
+        - paragraph [ref=f219e488]: Reach the right businesses. Understand their requirements. Create opportunities that matter.
+        - paragraph [ref=f219e489]:
+          - strong [ref=f219e490]: WebAnatomy
+          - text: Find Clarity in Chaos.
+      - img "NRE" [ref=f219e491]
+  - contentinfo [ref=f219e492]:
+    - generic [ref=f219e494]:
+      - generic [ref=f219e495]: Visual Design
+      - generic [ref=f219e496]: Branding & Identity
+      - generic [ref=f219e497]: Web Design & Development
+      - generic [ref=f219e498]: UI/UX Design
+      - generic [ref=f219e499]: Motion & Visual Design
+      - generic [ref=f219e500]: Visual Design
+      - generic [ref=f219e501]: Branding & Identity
+      - generic [ref=f219e502]: Web Design & Development
+      - generic [ref=f219e503]: UI/UX Design
+      - generic [ref=f219e504]: Motion & Visual Design
+      - generic [ref=f219e505]: Visual Design
+      - generic [ref=f219e506]: Branding & Identity
+      - generic [ref=f219e507]: Web Design & Development
+      - generic [ref=f219e508]: UI/UX Design
+      - generic [ref=f219e509]: Motion & Visual Design
+    - generic [ref=f219e510]:
+      - generic [ref=f219e511]:
+        - paragraph [ref=f219e512]: Marketing Tech based in Hyderabad.
+        - generic [ref=f219e513]:
+          - link "About us" [ref=f219e514] [cursor=pointer]:
+            - /url: /about
+          - link "Projects" [ref=f219e519] [cursor=pointer]:
+            - /url: /success-stories
+          - link "Services" [ref=f219e524] [cursor=pointer]:
+            - /url: /services
+          - link "Blogs" [ref=f219e529] [cursor=pointer]:
+            - /url: /blogs
+        - generic [ref=f219e534]:
+          - link [ref=f219e535] [cursor=pointer]:
+            - /url: https://www.facebook.com/p/Web-Anatomy-61560143882609/
+          - link [ref=f219e538] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/web-anatomy-in/
+          - link [ref=f219e541] [cursor=pointer]:
+            - /url: https://www.instagram.com/webanatomy.in?igsh=cHQ3aWxnMGZ1aXJu
+          - link [ref=f219e544] [cursor=pointer]:
+            - /url: https://www.behance.net/webanatomys
+      - generic [ref=f219e547]:
+        - generic [ref=f219e548]:
+          - link "Privacy policy" [ref=f219e549] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Terms of service" [ref=f219e550] [cursor=pointer]:
+            - /url: /terms-of-service
+        - generic [ref=f219e551]:
+          - generic [ref=f219e552]:
+            - generic [ref=f219e553]: LOCATION
+            - generic [ref=f219e554]:
+              - generic [ref=f219e555]:
+                - img "India" [ref=f219e556]
+                - strong [ref=f219e557]: India
+              - link [ref=f219e558] [cursor=pointer]:
+                - /url: https://businessanatomy.co.uk/
+                - img "UK" [ref=f219e559]
+                - strong [ref=f219e560]: UK
+              - link [ref=f219e561] [cursor=pointer]:
+                - /url: https://businessanatomy.co.uk/
+                - img "South Africa" [ref=f219e562]
+                - strong [ref=f219e563]: South Africa
+          - generic [ref=f219e564]:
+            - generic [ref=f219e565]: CONTACT US
+            - link "+91 97050 30977" [ref=f219e566] [cursor=pointer]:
+              - /url: tel:+919705030977
+            - generic [ref=f219e567]: EMAIL
+            - link "hello@webanatomy.in" [ref=f219e568] [cursor=pointer]:
+              - /url: mailto:hello@webanatomy.in
+        - generic [ref=f219e570]:
+          - generic [ref=f219e571]: MON—FRI
+          - generic [ref=f219e572]: 09.00am—06.00pm
+    - generic [ref=f219e575]:
+      - generic [ref=f219e576]: Find Clarity In Chaos.
+      - generic [ref=f219e577]: Find Clarity In Chaos.
+      - generic [ref=f219e578]: Find Clarity In Chaos.
+      - generic [ref=f219e579]: Find Clarity In Chaos.
+  - button "Open Next.js Dev Tools" [ref=f219e585] [cursor=pointer]
+  - alert [ref=f219e589]

@@ -1,14 +1,11 @@
 "use client";
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { usePathname } from 'next/navigation';
-import { LenisContext } from './LenisContext';
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 function LenisProvider({ children }) {
-  const [lenis, setLenis] = useState(null);
-  const [isLoading, setIsLoading] = useState(true);
   const lenisRef = useRef(null);
   const pathname = usePathname();
 
@@ -30,8 +27,6 @@ function LenisProvider({ children }) {
     });
 
     lenisRef.current = newLenis;
-    setLenis(newLenis);
-    setIsLoading(false);
 
     // Sync Lenis with GSAP ScrollTrigger
     gsap.registerPlugin(ScrollTrigger);
@@ -49,19 +44,10 @@ function LenisProvider({ children }) {
       gsap.ticker.remove(update);
       newLenis.destroy();
       lenisRef.current = null;
-      setLenis(null);
     };
   }, []);
 
-  if (isLoading) {
-    return null;
-  }
-
-  return (
-    <LenisContext.Provider value={lenis}>
-      {children}
-    </LenisContext.Provider>
-  );
+  return children;
 }
 
 export default LenisProvider;

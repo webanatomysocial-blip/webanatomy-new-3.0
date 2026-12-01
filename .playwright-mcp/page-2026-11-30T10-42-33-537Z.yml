@@ -1,0 +1,535 @@
+- generic [active] [ref=f163e1]:
+  - banner [ref=f163e2]:
+    - link [ref=f163e3] [cursor=pointer]:
+      - /url: /
+      - img "Web Anatomy Logo" [ref=f163e4]
+    - button "Open Menu" [ref=f163e5] [cursor=pointer]
+  - generic [ref=f163e11]:
+    - generic [ref=f163e12]:
+      - generic [ref=f163e13]: Design · Engineering · Growth
+      - heading "Engineering Digital Experiences That Define Brands and Drive Growth." [level=1] [ref=f163e16]
+    - generic [ref=f163e17]:
+      - link "Explore our Works Explore our Works" [ref=f163e18] [cursor=pointer]:
+        - /url: /success-stories
+        - generic [ref=f163e19]:
+          - generic [ref=f163e20]: Explore our Works
+          - generic [ref=f163e21]: Explore our Works
+      - link "Book a Free Call Book a Free Call" [ref=f163e22] [cursor=pointer]:
+        - /url: /contact
+        - generic [ref=f163e23]:
+          - generic [ref=f163e24]: Book a Free Call
+          - generic [ref=f163e25]: Book a Free Call
+  - generic [ref=f163e31]:
+    - generic [ref=f163e32]:
+      - generic [ref=f163e33]:
+        - img "Forbes" [ref=f163e35]
+        - generic [ref=f163e36]: Featured in Forbes
+      - generic [ref=f163e37]: About Web Anatomy
+    - generic [ref=f163e43]:
+      - generic [ref=f163e44]: At Web Anatomy, we believe that every business
+      - generic [ref=f163e45]: deserves a digital presence that is as ambitious
+      - generic [ref=f163e46]: as the vision behind it, and we have built
+      - generic [ref=f163e47]: our entire practice around making that a reality.
+    - generic [ref=f163e48]:
+      - generic [ref=f163e49]:
+        - generic [ref=f163e50]: 0+
+        - paragraph [ref=f163e51]: Global Clients
+      - generic [ref=f163e52]:
+        - generic [ref=f163e53]: 0+
+        - paragraph [ref=f163e54]: Projects Delivered
+      - generic [ref=f163e55]:
+        - generic [ref=f163e56]: 0+
+        - paragraph [ref=f163e57]: Years of Craft
+      - generic [ref=f163e58]:
+        - generic [ref=f163e59]: 0+
+        - paragraph [ref=f163e60]: Expert Team
+  - generic [ref=f163e61]:
+    - generic [ref=f163e62]:
+      - heading "Case Studies" [level=2] [ref=f163e63]
+      - generic [ref=f163e64] [cursor=pointer]: Highlights
+    - generic [ref=f163e67]:
+      - 'link "Case study: Leenus India – Generating ₹54 Cr+ Pipeline with ₹47K in Ad Spend" [ref=f163e68] [cursor=pointer]':
+        - /url: /success-stories/leenus-india
+        - img "Leenus India – Generating ₹54 Cr+ Pipeline with ₹47K in Ad Spend" [ref=f163e70]
+        - generic [ref=f163e71]:
+          - heading "Leenus India – Generating ₹54 Cr+ Pipeline with ₹47K in Ad Spend" [level=3] [ref=f163e72]
+          - generic [ref=f163e73]: Ads
+      - 'link "Case study: The Pied Piper: A Children''s Club" [ref=f163e74] [cursor=pointer]':
+        - /url: /success-stories/piedpippers
+        - 'img "The Pied Piper: A Children''s Club" [ref=f163e76]'
+        - generic [ref=f163e77]:
+          - 'heading "The Pied Piper: A Children''s Club" [level=3] [ref=f163e78]'
+          - generic [ref=f163e79]: Branding
+      - 'link "Case study: TheSase - Transforming Project Management" [ref=f163e80] [cursor=pointer]':
+        - /url: /success-stories/TheSase
+        - img "TheSase - Transforming Project Management" [ref=f163e82]
+        - generic [ref=f163e83]:
+          - heading "TheSase - Transforming Project Management" [level=3] [ref=f163e84]
+          - generic [ref=f163e85]: UI/UX
+      - 'link "Case study: ThreatSenseAI" [ref=f163e86] [cursor=pointer]':
+        - /url: /success-stories/threatsenseai
+        - img "ThreatSenseAI" [ref=f163e88]
+        - generic [ref=f163e89]:
+          - heading "ThreatSenseAI" [level=3] [ref=f163e90]
+          - generic [ref=f163e91]: Branding
+  - generic [ref=f163e92]:
+    - generic [ref=f163e93]:
+      - heading "Our Services" [level=2] [ref=f163e94]
+      - generic [ref=f163e95] [cursor=pointer]: HighlightServices
+    - generic [ref=f163e98]:
+      - generic [ref=f163e99]:
+        - img "Product Engineering" [ref=f163e100]
+        - generic [ref=f163e102]: Service 1
+        - generic [ref=f163e106]:
+          - generic [ref=f163e107]:
+            - heading "Product Engineering" [level=3] [ref=f163e108]
+            - paragraph [ref=f163e109]: From complex SaaS platforms to consumer mobile applications built with the engineering depth that scales.
+          - generic [ref=f163e110]: Web • Mobile • SaaS Platforms
+      - generic [ref=f163e111]:
+        - img "Experience Design" [ref=f163e112]
+        - generic [ref=f163e114]: Service 2
+        - generic [ref=f163e118]:
+          - generic [ref=f163e119]:
+            - heading "Experience Design" [level=3] [ref=f163e120]
+            - paragraph [ref=f163e121]: Interfaces and experiences designed around the people who use them, not the people who build them.
+          - generic [ref=f163e122]: UI/UX • Design Systems • Research
+      - generic [ref=f163e123]:
+        - img "Brand & Identity" [ref=f163e124]
+        - generic [ref=f163e126]: Service 3
+        - generic [ref=f163e130]:
+          - generic [ref=f163e131]:
+            - heading "Brand & Identity" [level=3] [ref=f163e132]
+            - paragraph [ref=f163e133]: Identities built to command attention and hold it across every platform, every medium, every room.
+          - generic [ref=f163e134]: Logo • Guidelines • Assets
+      - generic [ref=f163e135]:
+        - img "Digital Marketing" [ref=f163e136]
+        - generic [ref=f163e138]: Service 4
+        - generic [ref=f163e142]:
+          - generic [ref=f163e143]:
+            - heading "Digital Marketing" [level=3] [ref=f163e144]
+            - paragraph [ref=f163e145]: Campaigns and content that find the right audience, earn their attention and convert it into growth.
+          - generic [ref=f163e146]: SEO • Performance • Social
+  - generic [ref=f163e150]:
+    - generic [ref=f163e151]:
+      - generic [ref=f163e152]: How We Work
+      - heading "Our Process" [level=2] [ref=f163e156]
+    - generic [ref=f163e157]:
+      - generic [ref=f163e158]: "01"
+      - heading "Discover & Question" [level=3] [ref=f163e159]
+      - generic [ref=f163e160]:
+        - img "Discover & Question"
+      - paragraph [ref=f163e161]: Every project begins with the questions most companies never ask. We immerse ourselves in your business, challenge your assumptions and build a clear picture of what actually needs to be solved before anything else begins.
+    - generic [ref=f163e162]:
+      - generic [ref=f163e163]: "02"
+      - heading "Strategise & Design" [level=3] [ref=f163e164]
+      - generic [ref=f163e165]:
+        - img "Strategise & Design"
+      - paragraph [ref=f163e166]: With a deep understanding of your users and your goals, we define the strategy and design the experience. Every decision is deliberate, every interaction considered and every screen tested against what your users actually need.
+    - generic [ref=f163e167]:
+      - generic [ref=f163e168]: "03"
+      - heading "Build & Engineer" [level=3] [ref=f163e169]
+      - generic [ref=f163e170]:
+        - img "Build & Engineer"
+      - paragraph [ref=f163e171]: Our engineering teams bring the design to life with precision and care on time, on budget and built with the architecture to scale from the very first day.
+    - generic [ref=f163e172]:
+      - generic [ref=f163e173]: "04"
+      - heading "Launch & Grow" [level=3] [ref=f163e174]
+      - generic [ref=f163e175]:
+        - img "Launch & Grow"
+      - paragraph [ref=f163e176]: Launch is the beginning, not the end. We track performance, measure outcomes and keep refining because the best digital products are never finished, they are continuously made better.
+  - generic [ref=f163e178]:
+    - generic [ref=f163e179]:
+      - generic [ref=f163e180]:
+        - generic [ref=f163e181]:
+          - generic [ref=f163e182]: ✦
+          - text: Highlights
+        - heading "Our Perspective" [level=2] [ref=f163e183]
+      - paragraph [ref=f163e184]: We fuse human intuition with intelligent systems to craft experiences that define brands and drive growth.
+    - generic [ref=f163e185]:
+      - generic [ref=f163e186] [cursor=pointer]:
+        - img "Human x Machine" [ref=f163e187]
+        - generic [ref=f163e188]:
+          - heading "Human × Machine" [level=3] [ref=f163e189]
+          - paragraph [ref=f163e190]: The most powerful digital products are built at the intersection of deep technology and deep human understanding. We never lose sight of either side of that equation.
+          - generic [ref=f163e191]: "01"
+      - generic [ref=f163e194] [cursor=pointer]:
+        - img "Design With Intent" [ref=f163e195]
+        - generic [ref=f163e196]:
+          - heading "Design With Intent" [level=3] [ref=f163e197]
+          - paragraph [ref=f163e198]: Every element of a great digital product exists for a reason. We question every decision, remove everything unnecessary and keep only what genuinely serves the person using it.
+          - generic [ref=f163e199]: "02"
+      - generic [ref=f163e202] [cursor=pointer]:
+        - img "Future-First Thinking" [ref=f163e203]
+        - generic [ref=f163e204]:
+          - heading "Future-First Thinking" [level=3] [ref=f163e205]
+          - paragraph [ref=f163e206]: We build for where your business is going, not just where it is today. Every product we deliver is architected to grow, scale and evolve alongside the ambitions of the business behind it.
+          - generic [ref=f163e207]: "03"
+      - generic [ref=f163e210] [cursor=pointer]:
+        - img "Ethical by Design" [ref=f163e211]
+        - generic [ref=f163e212]:
+          - heading "Ethical by Design" [level=3] [ref=f163e213]
+          - paragraph [ref=f163e214]: We believe technology built with the user's best interests at its core performs better, lasts longer and earns more trust. That principle guides every decision we make.
+          - generic [ref=f163e215]: "04"
+  - generic [ref=f163e219]:
+    - generic [ref=f163e220]:
+      - generic [ref=f163e221]: What Sets Us Apart
+      - heading "How We Work With You" [level=2] [ref=f163e224]
+    - generic [ref=f163e226]:
+      - generic [ref=f163e227]:
+        - heading "Results That Matter" [level=3] [ref=f163e232]
+        - paragraph [ref=f163e234]: Good design and solid engineering are not the finish line, they are the foundation. What matters is what happens after launch. More leads, better conversion, stronger brand recognition and a product your users keep coming back to.
+      - generic [ref=f163e235]:
+        - heading "We Think Like Your Users" [level=3] [ref=f163e240]
+        - paragraph [ref=f163e242]: Before a single screen is designed or a line of code is written, we put ourselves in the shoes of the people who will use what we build. That thinking is what separates good products from great ones.
+      - generic [ref=f163e243]:
+        - heading "Strategy Before Everything" [level=3] [ref=f163e248]
+        - paragraph [ref=f163e250]: We question the brief before we answer it. The right solution always begins with the right understanding, and we never skip that step.
+      - generic [ref=f163e251]:
+        - heading "Built to Scale" [level=3] [ref=f163e256]
+        - paragraph [ref=f163e258]: Every product we deliver is engineered with the architecture to grow. We build for where your business is going, not just where it is today.
+      - generic [ref=f163e259]:
+        - heading "True Partners" [level=3] [ref=f163e264]
+        - paragraph [ref=f163e266]: We work alongside our clients the way a great co-founder would be deeply invested, consistently communicative and always thinking about what comes next.
+  - generic [ref=f163e268]:
+    - generic [ref=f163e269]:
+      - heading "What We Do" [level=2] [ref=f163e270]
+      - generic [ref=f163e271]:
+        - generic [ref=f163e272]: ✦
+        - text: Key milestones
+    - generic [ref=f163e273]:
+      - generic [ref=f163e274]:
+        - img "24/7 Priority Care" [ref=f163e276]
+        - generic [ref=f163e277]:
+          - heading "24/7 Priority Care" [level=3] [ref=f163e278]
+          - paragraph [ref=f163e279]: Every client has a dedicated team that is reachable when it matters. Urgent timelines, critical updates and important decisions never wait until Monday morning.
+      - generic [ref=f163e280]:
+        - generic [ref=f163e281]:
+          - heading "Built on Strategy" [level=3] [ref=f163e282]
+          - paragraph [ref=f163e283]: Every product we build starts with a strategic foundation because the best engineering in the world means nothing if it is solving the wrong problem.
+        - img "Built on Strategy" [ref=f163e285]
+      - generic [ref=f163e286]:
+        - img "Brand at Your Fingertips" [ref=f163e288]
+        - generic [ref=f163e289]:
+          - heading "Brand at Your Fingertips" [level=3] [ref=f163e290]
+          - paragraph [ref=f163e291]: We build brand systems that travel consistently across every platform, every campaign and every customer touchpoint your business will ever need.
+      - generic [ref=f163e292]:
+        - generic [ref=f163e293]:
+          - heading "Engineering That Scales" [level=3] [ref=f163e294]
+          - paragraph [ref=f163e295]: From the first line of code to the final deployment, we build with the architecture that grows alongside your business without needing to be rebuilt from scratch.
+        - img "Engineering That Scales" [ref=f163e297]
+      - generic [ref=f163e298]:
+        - img "Design That Converts" [ref=f163e300]
+        - generic [ref=f163e301]:
+          - heading "Design That Converts" [level=3] [ref=f163e302]
+          - paragraph [ref=f163e303]: Every screen, every interaction and every user journey is designed with one goal, turning visitors into customers and customers into advocates.
+      - generic [ref=f163e304]:
+        - generic [ref=f163e305]:
+          - heading "Marketing That Performs" [level=3] [ref=f163e306]
+          - paragraph [ref=f163e307]: Data-driven campaigns across every major platform, built to find the right audience, earn their attention and convert it into measurable business growth.
+        - img "Marketing That Performs" [ref=f163e309]
+  - generic [ref=f163e311]:
+    - generic [ref=f163e312]:
+      - heading "Results Are Better When They Speak." [level=2] [ref=f163e313]
+      - generic [ref=f163e314]:
+        - generic [ref=f163e315]: ✦
+        - text: Client testimonials
+    - paragraph [ref=f163e316]: Good work speaks for itself. But sometimes, it's better heard straight from the people we've worked with. Here's what our clients have to say about building, growing and creating something meaningful together.
+    - generic [ref=f163e317]:
+      - generic [ref=f163e318]:
+        - button "Play testimonial from Ganesh" [ref=f163e321] [cursor=pointer]
+        - generic [ref=f163e325]:
+          - heading "Ganesh" [level=3] [ref=f163e326]
+          - paragraph [ref=f163e327]: Leenus India
+      - generic [ref=f163e328]:
+        - button "Play testimonial from Raghu boddu" [ref=f163e331] [cursor=pointer]
+        - generic [ref=f163e335]:
+          - heading "Raghu boddu" [level=3] [ref=f163e336]
+          - paragraph [ref=f163e337]: ToggleNow
+  - generic [ref=f163e342]:
+    - generic [ref=f163e343]:
+      - generic [ref=f163e344]: ✦ Clients & Recognition
+      - heading "Businesses That Trust Web Anatomy to Get It Right." [level=2] [ref=f163e345]
+    - generic [ref=f163e347]:
+      - img "Client Logo" [ref=f163e350]
+      - img "Client Logo" [ref=f163e353]
+      - generic [ref=f163e355]:
+        - generic [ref=f163e356]: 100+
+        - generic [ref=f163e357]: Clients
+      - img "Client Logo" [ref=f163e360]
+      - img "Client Logo" [ref=f163e363]
+      - img "Client Logo" [ref=f163e366]
+      - img "Client Logo" [ref=f163e369]
+      - img "Client Logo" [ref=f163e372]
+      - img "Client Logo" [ref=f163e375]
+      - img "Client Logo" [ref=f163e378]
+      - img "Client Logo" [ref=f163e381]
+  - generic [ref=f163e383]:
+    - generic [ref=f163e384]:
+      - generic [ref=f163e385]:
+        - generic [ref=f163e386]: ✦
+        - text: Integrations
+      - heading "Your Entire Marketing, Managed From One Place" [level=2] [ref=f163e387]: Your Entire Marketing,Managed From One Place
+      - paragraph [ref=f163e388]: We connect every channel your audience uses search, social, email, and beyond into one strategy built around your goals and refined by real results.
+      - link "View All Services View All Services" [ref=f163e389] [cursor=pointer]:
+        - /url: /services
+        - generic [ref=f163e390]:
+          - generic [ref=f163e391]: View All Services
+          - generic [ref=f163e392]: View All Services
+    - paragraph [ref=f163e440]: “One strategy. Every platform.Measurable growth at every step.”
+  - generic [ref=f163e441]:
+    - heading "Clients" [level=2] [ref=f163e443]
+    - generic [ref=f163e444]:
+      - generic [ref=f163e446]:
+        - img "Client logo 1" [ref=f163e449]
+        - img "Client logo 2" [ref=f163e452]
+        - img "Client logo 3" [ref=f163e455]
+        - img "Client logo 4" [ref=f163e458]
+        - img "Client logo 5" [ref=f163e461]
+        - img "Client logo 6" [ref=f163e464]
+        - img "Client logo 7" [ref=f163e467]
+        - img "Client logo 8" [ref=f163e470]
+        - img "Client logo 9" [ref=f163e473]
+        - img "Client logo 10" [ref=f163e476]
+        - img "Client logo 11" [ref=f163e479]
+        - img "Client logo 12" [ref=f163e482]
+        - img "Client logo 13" [ref=f163e485]
+        - img "Client logo 14" [ref=f163e488]
+        - img "Client logo 15" [ref=f163e491]
+        - img "Client logo 16" [ref=f163e494]
+        - img "Client logo 17" [ref=f163e497]
+        - img "Client logo 18" [ref=f163e500]
+        - img "Client logo 19" [ref=f163e503]
+        - img "Client logo 20" [ref=f163e506]
+        - img "Client logo 21" [ref=f163e509]
+        - img "Client logo 22" [ref=f163e512]
+        - img "Client logo 23" [ref=f163e515]
+        - img "Client logo 24" [ref=f163e518]
+        - img "Client logo 25" [ref=f163e521]
+        - img "Client logo 26" [ref=f163e524]
+        - img "Client logo 27" [ref=f163e527]
+        - img "Client logo 28" [ref=f163e530]
+        - img "Client logo 29" [ref=f163e533]
+        - img "Client logo 30" [ref=f163e536]
+        - img "Client logo 31" [ref=f163e539]
+        - img "Client logo 32" [ref=f163e542]
+        - img "Client logo 33" [ref=f163e545]
+        - img "Client logo 34" [ref=f163e548]
+        - img "Client logo 35" [ref=f163e551]
+        - img "Client logo 36" [ref=f163e554]
+        - img "Client logo 37" [ref=f163e557]
+        - img "Client logo 38" [ref=f163e560]
+        - img "Client logo 39" [ref=f163e563]
+        - img "Client logo 40" [ref=f163e566]
+        - img "Client logo 41" [ref=f163e569]
+        - img "Client logo 42" [ref=f163e572]
+        - img "Client logo 43" [ref=f163e575]
+        - img "Client logo 44" [ref=f163e578]
+        - img "Client logo 45" [ref=f163e581]
+        - img "Client logo 46" [ref=f163e584]
+        - img "Client logo 47" [ref=f163e587]
+        - img "Client logo 48" [ref=f163e590]
+        - img "Client logo 49" [ref=f163e593]
+        - img "Client logo 50" [ref=f163e596]
+        - img "Client logo 51" [ref=f163e599]
+        - img "Client logo 52" [ref=f163e602]
+        - img "Client logo 53" [ref=f163e605]
+        - img "Client logo 54" [ref=f163e608]
+        - img "Client logo 55" [ref=f163e611]
+        - img "Client logo 56" [ref=f163e614]
+        - img "Client logo 57" [ref=f163e617]
+      - generic [ref=f163e619]:
+        - img "Client logo 1" [ref=f163e622]
+        - img "Client logo 2" [ref=f163e625]
+        - img "Client logo 3" [ref=f163e628]
+        - img "Client logo 4" [ref=f163e631]
+        - img "Client logo 5" [ref=f163e634]
+        - img "Client logo 6" [ref=f163e637]
+        - img "Client logo 7" [ref=f163e640]
+        - img "Client logo 8" [ref=f163e643]
+        - img "Client logo 9" [ref=f163e646]
+        - img "Client logo 10" [ref=f163e649]
+        - img "Client logo 11" [ref=f163e652]
+        - img "Client logo 12" [ref=f163e655]
+        - img "Client logo 13" [ref=f163e658]
+        - img "Client logo 14" [ref=f163e661]
+        - img "Client logo 15" [ref=f163e664]
+        - img "Client logo 16" [ref=f163e667]
+        - img "Client logo 17" [ref=f163e670]
+        - img "Client logo 18" [ref=f163e673]
+        - img "Client logo 19" [ref=f163e676]
+        - img "Client logo 20" [ref=f163e679]
+        - img "Client logo 21" [ref=f163e682]
+        - img "Client logo 22" [ref=f163e685]
+        - img "Client logo 23" [ref=f163e688]
+        - img "Client logo 24" [ref=f163e691]
+        - img "Client logo 25" [ref=f163e694]
+        - img "Client logo 26" [ref=f163e697]
+        - img "Client logo 27" [ref=f163e700]
+        - img "Client logo 28" [ref=f163e703]
+        - img "Client logo 29" [ref=f163e706]
+        - img "Client logo 30" [ref=f163e709]
+        - img "Client logo 31" [ref=f163e712]
+        - img "Client logo 32" [ref=f163e715]
+        - img "Client logo 33" [ref=f163e718]
+        - img "Client logo 34" [ref=f163e721]
+        - img "Client logo 35" [ref=f163e724]
+        - img "Client logo 36" [ref=f163e727]
+        - img "Client logo 37" [ref=f163e730]
+        - img "Client logo 38" [ref=f163e733]
+        - img "Client logo 39" [ref=f163e736]
+        - img "Client logo 40" [ref=f163e739]
+        - img "Client logo 41" [ref=f163e742]
+        - img "Client logo 42" [ref=f163e745]
+        - img "Client logo 43" [ref=f163e748]
+        - img "Client logo 44" [ref=f163e751]
+        - img "Client logo 45" [ref=f163e754]
+        - img "Client logo 46" [ref=f163e757]
+        - img "Client logo 47" [ref=f163e760]
+        - img "Client logo 48" [ref=f163e763]
+        - img "Client logo 49" [ref=f163e766]
+        - img "Client logo 50" [ref=f163e769]
+        - img "Client logo 51" [ref=f163e772]
+        - img "Client logo 52" [ref=f163e775]
+        - img "Client logo 53" [ref=f163e778]
+        - img "Client logo 54" [ref=f163e781]
+        - img "Client logo 55" [ref=f163e784]
+        - img "Client logo 56" [ref=f163e787]
+        - img "Client logo 57" [ref=f163e790]
+      - generic [ref=f163e792]:
+        - img "Client logo 1" [ref=f163e795]
+        - img "Client logo 2" [ref=f163e798]
+        - img "Client logo 3" [ref=f163e801]
+        - img "Client logo 4" [ref=f163e804]
+        - img "Client logo 5" [ref=f163e807]
+        - img "Client logo 6" [ref=f163e810]
+        - img "Client logo 7" [ref=f163e813]
+        - img "Client logo 8" [ref=f163e816]
+        - img "Client logo 9" [ref=f163e819]
+        - img "Client logo 10" [ref=f163e822]
+        - img "Client logo 11" [ref=f163e825]
+        - img "Client logo 12" [ref=f163e828]
+        - img "Client logo 13" [ref=f163e831]
+        - img "Client logo 14" [ref=f163e834]
+        - img "Client logo 15" [ref=f163e837]
+        - img "Client logo 16" [ref=f163e840]
+        - img "Client logo 17" [ref=f163e843]
+        - img "Client logo 18" [ref=f163e846]
+        - img "Client logo 19" [ref=f163e849]
+        - img "Client logo 20" [ref=f163e852]
+        - img "Client logo 21" [ref=f163e855]
+        - img "Client logo 22" [ref=f163e858]
+        - img "Client logo 23" [ref=f163e861]
+        - img "Client logo 24" [ref=f163e864]
+        - img "Client logo 25" [ref=f163e867]
+        - img "Client logo 26" [ref=f163e870]
+        - img "Client logo 27" [ref=f163e873]
+        - img "Client logo 28" [ref=f163e876]
+        - img "Client logo 29" [ref=f163e879]
+        - img "Client logo 30" [ref=f163e882]
+        - img "Client logo 31" [ref=f163e885]
+        - img "Client logo 32" [ref=f163e888]
+        - img "Client logo 33" [ref=f163e891]
+        - img "Client logo 34" [ref=f163e894]
+        - img "Client logo 35" [ref=f163e897]
+        - img "Client logo 36" [ref=f163e900]
+        - img "Client logo 37" [ref=f163e903]
+        - img "Client logo 38" [ref=f163e906]
+        - img "Client logo 39" [ref=f163e909]
+        - img "Client logo 40" [ref=f163e912]
+        - img "Client logo 41" [ref=f163e915]
+        - img "Client logo 42" [ref=f163e918]
+  - generic [ref=f163e920]:
+    - generic [ref=f163e921]:
+      - heading "Blogs" [level=2] [ref=f163e923]
+      - generic [ref=f163e924]: ✦ Key milestones
+    - paragraph [ref=f163e926]: Loading blogs...
+  - generic [ref=f163e927]:
+    - img "Trail 0"
+    - img "Trail 1"
+    - img "Trail 2"
+    - img "Trail 3"
+    - img "Trail 4"
+    - img "Trail 5"
+    - img "Trail 6"
+    - img "Trail 7"
+    - generic: Let's Talk
+  - generic [ref=f163e928]:
+    - heading "Ask ChatGPT And Claude About Web Anatomy" [level=4] [ref=f163e929]
+    - generic [ref=f163e930]:
+      - button "Claude" [ref=f163e931] [cursor=pointer]
+      - button "ChatGPT" [ref=f163e935] [cursor=pointer]
+  - contentinfo [ref=f163e939]:
+    - generic [ref=f163e941]:
+      - generic [ref=f163e942]: Visual Design
+      - generic [ref=f163e943]: Branding & Identity
+      - generic [ref=f163e944]: Web Design & Development
+      - generic [ref=f163e945]: UI/UX Design
+      - generic [ref=f163e946]: Motion & Visual Design
+      - generic [ref=f163e947]: Visual Design
+      - generic [ref=f163e948]: Branding & Identity
+      - generic [ref=f163e949]: Web Design & Development
+      - generic [ref=f163e950]: UI/UX Design
+      - generic [ref=f163e951]: Motion & Visual Design
+      - generic [ref=f163e952]: Visual Design
+      - generic [ref=f163e953]: Branding & Identity
+      - generic [ref=f163e954]: Web Design & Development
+      - generic [ref=f163e955]: UI/UX Design
+      - generic [ref=f163e956]: Motion & Visual Design
+    - generic [ref=f163e957]:
+      - generic [ref=f163e958]:
+        - paragraph [ref=f163e959]: Marketing Tech based in Hyderabad.
+        - generic [ref=f163e960]:
+          - link "About us" [ref=f163e961] [cursor=pointer]:
+            - /url: /about
+          - link "Projects" [ref=f163e966] [cursor=pointer]:
+            - /url: /success-stories
+          - link "Services" [ref=f163e971] [cursor=pointer]:
+            - /url: /services
+          - link "Blogs" [ref=f163e976] [cursor=pointer]:
+            - /url: /blogs
+        - generic [ref=f163e981]:
+          - link [ref=f163e982] [cursor=pointer]:
+            - /url: https://www.facebook.com/p/Web-Anatomy-61560143882609/
+          - link [ref=f163e985] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/web-anatomy-in/
+          - link [ref=f163e988] [cursor=pointer]:
+            - /url: https://www.instagram.com/webanatomy.in?igsh=cHQ3aWxnMGZ1aXJu
+          - link [ref=f163e991] [cursor=pointer]:
+            - /url: https://www.behance.net/webanatomys
+      - generic [ref=f163e994]:
+        - generic [ref=f163e995]:
+          - link "Privacy policy" [ref=f163e996] [cursor=pointer]:
+            - /url: /privacy-policy
+          - link "Terms of service" [ref=f163e997] [cursor=pointer]:
+            - /url: /terms-of-service
+        - generic [ref=f163e998]:
+          - generic [ref=f163e999]:
+            - generic [ref=f163e1000]: LOCATION
+            - generic [ref=f163e1001]:
+              - generic [ref=f163e1002]:
+                - img "India" [ref=f163e1003]
+                - strong [ref=f163e1004]: India
+              - link [ref=f163e1005] [cursor=pointer]:
+                - /url: https://businessanatomy.co.uk/
+                - img "UK" [ref=f163e1006]
+                - strong [ref=f163e1007]: UK
+              - link [ref=f163e1008] [cursor=pointer]:
+                - /url: https://businessanatomy.co.uk/
+                - img "South Africa" [ref=f163e1009]
+                - strong [ref=f163e1010]: South Africa
+          - generic [ref=f163e1011]:
+            - generic [ref=f163e1012]: CONTACT US
+            - link "+91 97050 30977" [ref=f163e1013] [cursor=pointer]:
+              - /url: tel:+919705030977
+            - generic [ref=f163e1014]: EMAIL
+            - link "hello@webanatomy.in" [ref=f163e1015] [cursor=pointer]:
+              - /url: mailto:hello@webanatomy.in
+        - generic [ref=f163e1017]:
+          - generic [ref=f163e1018]: MON—FRI
+          - generic [ref=f163e1019]: 09.00am—06.00pm
+    - generic [ref=f163e1021]:
+      - generic [ref=f163e1022]: Find Clarity In Chaos.
+      - generic [ref=f163e1023]: Find Clarity In Chaos.
+      - generic [ref=f163e1024]: Find Clarity In Chaos.
+      - generic [ref=f163e1025]: Find Clarity In Chaos.
+  - button "Open Next.js Dev Tools" [ref=f163e1031] [cursor=pointer]
