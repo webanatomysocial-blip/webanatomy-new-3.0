@@ -11,6 +11,7 @@ import Eryntis from '@/works/erynits';
 import Mudra from '@/works/mudra';
 import Prugens from '@/works/prugens';
 import LeenusIndia from '@/works/leenusIndia';
+import NRECaseStudy from '@/works/nreCaseStudy';
 
 export default function WorkPageClient({ id }) {
   if (!id) {
@@ -30,6 +31,9 @@ export default function WorkPageClient({ id }) {
 
   const workIdLower = work.id?.toString().toLowerCase();
 
+  if (workIdLower === 'nre-industries') {
+    return <NRECaseStudy />;
+  }
   if (workIdLower === 'togglenow') {
     return <ToggleNow />;
   }

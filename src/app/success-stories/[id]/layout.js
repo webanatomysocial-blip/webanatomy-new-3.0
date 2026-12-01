@@ -55,6 +55,15 @@ export async function generateMetadata({ params }) {
       },
     };
   }
+  if (idLower === 'nre-industries') {
+    return {
+      title: "NRE Industries LLP Case Study | ₹4 Crore Revenue | Web Anatomy",
+      description: "See how Web Anatomy drove ₹4 Crore in storage tank revenue for NRE Industries LLP through PEB and underground fuel tank campaigns on Meta Ads, Google Ads, SEO and organic social media.",
+      alternates: {
+        canonical: "/success-stories/nre-industries",
+      },
+    };
+  }
 
 
   return {
