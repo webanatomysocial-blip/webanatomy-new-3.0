@@ -12,16 +12,6 @@ import nreCaseStudyCard from "../WorkImages/nre/card.webp";
 
 export const worksMetadata = [
   {
-    id: "nre-industries",
-    title: "Driving ₹4 Crore in Industrial Revenue For NRE Through Performance Marketing",
-    category: "Ads",
-    description: "How Web Anatomy built a digital growth system for NRE Industries LLP across Meta Ads, Google Ads, SEO and organic social, generating ₹4 Crore in storage tank revenue.",
-    image: nreCaseStudyCard,
-    slug: "nre-industries",
-    icon: FiBriefcase,
-    logoImage: null,
-  },
-  {
     id: "ToggleNow",
     title: "ToggleNow - Transforming ToggleNow’s Enterprise Digital Presence",
     category: "UI/UX",
@@ -102,6 +92,16 @@ export const worksMetadata = [
     image: leenusIndiaCard,
     slug: "leenus-india",
     icon: FiTrendingUp,
+    logoImage: null,
+  },
+  {
+    id: "nre-industries",
+    title: "Driving ₹4 Crore in Industrial Revenue For NRE Through Performance Marketing",
+    category: "Ads",
+    description: "How Web Anatomy built a digital growth system for NRE Industries LLP across Meta Ads, Google Ads, SEO and organic social, generating ₹4 Crore in storage tank revenue.",
+    image: nreCaseStudyCard,
+    slug: "nre-industries",
+    icon: FiBriefcase,
     logoImage: null,
   },
 ];
