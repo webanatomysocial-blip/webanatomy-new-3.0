@@ -20,7 +20,6 @@ export const worksMetadata = [
     slug: "nre-industries",
     icon: FiBriefcase,
     logoImage: null,
-    hideInPortfolio: true, // page is live at /success-stories/nre-industries but hidden from the listing and home page
   },
   {
     id: "ToggleNow",
