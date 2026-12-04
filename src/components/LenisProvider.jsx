@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import Lenis from "lenis";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { LenisContext } from "./LenisContext";
 
 function LenisProvider({ children }) {
   const lenisRef = useRef(null);
@@ -47,7 +48,7 @@ function LenisProvider({ children }) {
     };
   }, []);
 
-  return children;
+  return <LenisContext.Provider value={lenisRef}>{children}</LenisContext.Provider>;
 }
 
 export default LenisProvider;

@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
+import React, { useContext, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { LenisContext } from "../components/LenisContext";
 import { FiEye, FiMousePointer, FiTrendingUp, FiKey, FiRadio, FiFileText, FiUser, FiClock } from "react-icons/fi";
 import "../workCss/nreCss/nreCaseStudy.css";
 import heroImg from "../WorkImages/nre/hero.webp";
@@ -130,8 +131,8 @@ function AdCarousel({ items, tall = false, variant }) {
     const el = rootRef.current;
     if (!el) return;
     if (typeof IntersectionObserver === "undefined") {
-      setIsInView(true);
-      return;
+      const frame = requestAnimationFrame(() => setIsInView(true));
+      return () => cancelAnimationFrame(frame);
     }
     const io = new IntersectionObserver(([entry]) => setIsInView(entry.isIntersecting), {
       threshold: 0.25,
@@ -459,13 +460,81 @@ function MiniKpi({ icon: Icon, to, decimals = 0, suffix = "", label, run }) {
   );
 }
 
+const NAV_SECTIONS = [
+  ["#challenge", "The Challenge"],
+  ["#peb-ads", "PEB Ads"],
+  ["#fuel-tank-ads", "Fuel Tank Ads"],
+  ["#seo", "SEO"],
+  ["#social-media", "Social Media"],
+  ["#impact", "Impact"],
+];
+
 /* ---------- main page ---------- */
 
 export default function NRECaseStudy() {
+  const lenisRef = useContext(LenisContext);
   const googlePerfRef = useRef(null);
   const googleRun = useInViewOnce(googlePerfRef, 0.25);
   const seoKpiRef = useRef(null);
   const seoRun = useInViewOnce(seoKpiRef, 0.25);
+  const navRef = useRef(null);
+  const [navVisible, setNavVisible] = useState(false);
+  const [activeSection, setActiveSection] = useState("");
+  useEffect(() => {
+    // Show the floating section dock once the visitor scrolls past the hero start,
+    // and hide it once the closing roof-card section enters the lower half of the screen.
+    const update = () => {
+      const vh = window.innerHeight;
+      const started = window.scrollY > 40;
+      const closingCard = document.querySelector(".nre-case-impact-card-section");
+      const closingReached = closingCard ? closingCard.getBoundingClientRect().top < vh * 0.65 : false;
+      setNavVisible(started && !closingReached);
+
+      let current = "";
+      for (const [href] of NAV_SECTIONS) {
+        const el = document.getElementById(href.slice(1));
+        if (el && el.getBoundingClientRect().top <= vh * 0.45) {
+          current = href;
+        }
+      }
+      setActiveSection(current);
+    };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
+  useEffect(() => {
+    const nav = navRef.current;
+    if (!nav || !activeSection) return;
+    const activeEl = nav.querySelector(`a[href="${activeSection}"]`);
+    if (!activeEl) return;
+    const left = activeEl.offsetLeft - (nav.clientWidth - activeEl.clientWidth) / 2;
+    nav.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+  }, [activeSection]);
+
+  const handleNavClick = (e, href) => {
+    e.preventDefault();
+    const target = document.getElementById(href.slice(1));
+    if (!target) return;
+    setActiveSection(href);
+    const lenis = lenisRef?.current;
+    if (typeof lenis?.scrollTo === "function") {
+      lenis.scrollTo(target, {
+        offset: -24,
+        duration: 1.15,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      });
+    } else {
+      const top = Math.max(0, target.getBoundingClientRect().top + window.scrollY - 24);
+      window.scrollTo({ top, behavior: "smooth" });
+    }
+  };
+
   const socialLowerRef = useRef(null);
   const socialRun = useInViewOnce(socialLowerRef, 0.25);
   const linkedinRef = useRef(null);
@@ -473,13 +542,30 @@ export default function NRECaseStudy() {
 
   return (
     <main className="nre-case">
+      <nav
+        ref={navRef}
+        className={`nre-case-sticky-nav${navVisible ? " is-visible" : ""}`}
+        aria-label="Case study sections"
+      >
+        {NAV_SECTIONS.map(([href, label]) => (
+          <a
+            key={href}
+            href={href}
+            className={activeSection === href ? "is-active" : undefined}
+            aria-current={activeSection === href ? "location" : undefined}
+            onClick={(e) => handleNavClick(e, href)}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
       {/* 1. Hero */}
       <section className="nre-case-hero" style={{ backgroundImage: `url(${src(NRE_ASSETS.hero)})` }}>
         <div className="nre-case-hero__scrim" />
         <div className="nre-case-hero__inner">
           <Eyebrow tone="light">
             <span className="nre-case-hero__brand">NRE Industries</span>
-            <span> // PEB + INDUSTRIAL STORAGE</span>
+            <span>{" // PEB + INDUSTRIAL STORAGE"}</span>
           </Eyebrow>
           <h1>
             Driving Business Growth.
@@ -521,22 +607,24 @@ export default function NRECaseStudy() {
           <aside className="nre-case-grid__left">
             <p className="nre-case-services__label nre-case-body">Services Provided</p>
             <div className="nre-case-pills">
-              {["Performance Marketing", "SEO", "Organic Social Media", "Website"].map((s) => (
+              {["Performance Marketing", "SEO", "Organic Social Media", "Website", "UI/UX"].map((s) => (
                 <span key={s}>{s}</span>
               ))}
             </div>
             <div className="nre-case-forbes" aria-label="Featured on Forbes">
               <a
-                className="nre-case-forbes__nre-link"
+                className="nre-case-forbes__feature-link"
                 href="https://pebpro.in/blog/founder-got-featured-on-forbes-india/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Read NRE's Forbes feature"
               >
-                <img src={src(NRE_ASSETS.nreLogo)} alt="NRE" />
+                <span className="nre-case-forbes__top">
+                  <img className="nre-case-forbes__nre" src={src(NRE_ASSETS.nreLogo)} alt="NRE" />
+                  <span>Featured on</span>
+                </span>
+                <span className="nre-case-forbes__wordmark">Forbes</span>
               </a>
-              <span className="nre-case-forbes__kicker">Featured on</span>
-              <span className="nre-case-forbes__name">Forbes</span>
             </div>
           </aside>
           <div className="nre-case-grid__right">
@@ -570,7 +658,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 4. The challenge */}
-      <section className="nre-case-challenge-wrap">
+      <section className="nre-case-challenge-wrap" id="challenge">
         <div className="nre-case-challenge-card">
           <div className="nre-case-challenge-card__left">
             <div>
@@ -610,7 +698,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 5. 01 PEB structures */}
-      <section className="nre-case-white nre-case-peb">
+      <section className="nre-case-white nre-case-peb" id="peb-ads">
         <div className="nre-case-peb__inner">
           <PebPhases />
 
@@ -637,7 +725,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 6. 02 Underground fuel tanks */}
-      <section className="nre-case-tanks">
+      <section className="nre-case-tanks" id="fuel-tank-ads">
         <div className="nre-case-tanks__inner">
           <p className="nre-case-tanks__eyebrow nre-case-body">ADS for Underground Fuel Tanks</p>
           <div className="nre-case-tanks__card">
@@ -706,7 +794,6 @@ export default function NRECaseStudy() {
         <div className="nre-case-google__inner">
           <p className="nre-case-google__eyebrow nre-case-body">Google Ads &amp; LinkedIn</p>
           <h2>Exploring Additional Acquisition Channels</h2>
-          <p className="nre-case-google__sub nre-case-body">Exploring Additional Digital Advertising Opportunities</p>
           <p className="nre-case-body">
             Alongside Meta Ads, we experimented with Google Ads and LinkedIn to evaluate their potential
             for reaching industrial decision-makers.
@@ -776,7 +863,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 9. SEO: top banner with overlapping keyword table */}
-      <section className="nre-case-seo-top">
+      <section className="nre-case-seo-top" id="seo">
         <div
           className="nre-case-seo-top__banner"
           style={{ backgroundImage: `url(${src(NRE_ASSETS.seoSteelBanner)})` }}
@@ -846,7 +933,7 @@ export default function NRECaseStudy() {
             items={NRE_ASSETS.seoLaptopMockups}
             variant="laptop"
           />
-          <p className="nre-case-seo-lower__caption nre-case-body">
+          <p className="nre-case-seo-lower__caption nre-case-seo-lower__caption--laptop nre-case-body">
             We also worked on search terms related to underground fuel storage tanks and diesel storage
             tank manufacturers, extending the organic search strategy across the company&apos;s service
             categories.
@@ -886,7 +973,7 @@ export default function NRECaseStudy() {
               </div>
             </div>
           </div>
-          <p className="nre-case-seo-lower__caption nre-case-body">
+          <p className="nre-case-seo-lower__caption nre-case-seo-lower__caption--laptop nre-case-body">
             Organic search became the second-largest source of website traffic, indicating its
             contribution to search visibility and website discovery
           </p>
@@ -909,7 +996,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 10. Organic social: top block */}
-      <section className="nre-case-white nre-case-social">
+      <section className="nre-case-white nre-case-social" id="social-media">
         <div className="nre-case-social__top">
           <p className="nre-case-social__eyebrow nre-case-body">Organic Social Media</p>
           <h2>Building Visibility And Industry Credibility</h2>
@@ -1028,7 +1115,7 @@ export default function NRECaseStudy() {
       </section>
 
       {/* 11. The impact: summary table */}
-      <section className="nre-case-impact-top">
+      <section className="nre-case-impact-top" id="impact">
         <div className="nre-case-impact-top__inner">
           <p className="nre-case-impact-top__eyebrow nre-case-body">The Impact</p>
           <h2>A More Focused Digital Growth Strategy</h2>

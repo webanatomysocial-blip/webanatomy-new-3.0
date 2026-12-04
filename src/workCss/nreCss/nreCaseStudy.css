@@ -7,8 +7,8 @@
   --nre-case-grey: #f8f9fb;
   --nre-case-grey-2: #f3f5f8;
   --nre-case-steel: #dce6f7;
-  --nre-case-blue: #0052cc;
-  --nre-case-blue-2: #0a58ca;
+  --nre-case-blue: #012B9D;
+  --nre-case-blue-2: #012B9D;
   --nre-case-charcoal: #0b0d10;
   --nre-case-charcoal-2: #111318;
   --nre-case-ink: #111318;
@@ -91,7 +91,7 @@
   color: #bcd3ff;
 }
 .nre-case-eyebrow--seo {
-  color: #3b82f6;
+  color: var(--nre-case-blue);
 }
 .nre-case-h2--blue {
   color: var(--nre-case-blue);
@@ -267,49 +267,20 @@
 }
 .nre-case .nre-case-forbes {
   position: relative;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
+  width: min(100%, 360px);
   margin-top: 56px;
-  padding-top: 18px;
-  color: #111827;
 }
-.nre-case .nre-case-forbes::before {
-  content: "";
-  width: 56px;
-  height: 1px;
-  position: absolute;
-  top: 0;
-  left: 0;
-  background: var(--nre-case-blue);
-}
-.nre-case .nre-case-forbes__kicker {
-  color: #697180;
-  font-size: 12px;
-  font-weight: 400;
-  line-height: 1.3;
-  letter-spacing: 0.02em;
-}
-.nre-case .nre-case-forbes__name {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 64px;
-  font-weight: 400;
-  line-height: 0.95;
-  letter-spacing: -0.055em;
-}
-.nre-case .nre-case-forbes__nre-link {
-  display: inline-flex;
-  align-items: center;
-  width: fit-content;
-  margin: 0 0 14px;
+.nre-case .nre-case-forbes__feature-link {
+  display: block;
+  line-height: 0;
   transition: transform 180ms ease;
 }
-.nre-case .nre-case-forbes__nre-link:hover {
+.nre-case .nre-case-forbes__feature-link:hover {
   transform: translateX(4px);
 }
-.nre-case .nre-case-forbes__nre-link img {
+.nre-case .nre-case-forbes__feature-link img {
   display: block;
-  width: 88px;
+  width: 100%;
   height: auto;
 }
 .nre-case-overview h2 {
@@ -379,14 +350,9 @@
   max-width: none;
   margin-left: 0; /* flush to the left screen edge; right edge keeps the gutter */
   border-radius: 0 28px 28px 0;
-  background: linear-gradient(
-    100deg,
-    #4a6ee6 0%,
-    #2a46c0 45%,
-    #1d2394 100%
-  ); /* from approved screenshot */
+  background: var(--nre-case-blue);
   display: grid;
-  grid-template-columns: 42% 1fr;
+  grid-template-columns: 53% 1fr;
   gap: 48px;
   padding: 56px var(--nre-case-gutter) 0 var(--nre-case-gutter);
 }
@@ -919,7 +885,7 @@
   background: #e6effd;
 }
 .nre-case-phase__tab:focus-visible {
-  outline: 2px solid #0052cc;
+  outline: 2px solid var(--nre-case-blue);
   outline-offset: -2px;
 }
 .nre-case-phase__tab.is-active {
@@ -946,13 +912,13 @@
   font-size: 18px;
   font-weight: 300;
   line-height: 1.35;
-  color: #1d5fd1;
+  color: var(--nre-case-blue);
 }
 .nre-case-phase__tab.is-active .nre-case-phase__num {
-  color: #0052cc;
+  color: var(--nre-case-blue);
 }
 .nre-case-phase__tab.is-active .nre-case-phase__title {
-  color: #0a46a8;
+  color: var(--nre-case-blue);
   font-weight: 500;
 }
 .nre-case-phase__panel {
@@ -1107,7 +1073,7 @@
   font-size: 24px;
   font-weight: 300;
   line-height: 1.2;
-  color: #0a58ca;
+  color: var(--nre-case-blue);
   margin: 0 0 10px;
 }
 .nre-case-tanks__sub {
@@ -1139,7 +1105,7 @@
   min-height: 0;
   padding: 72px var(--nre-case-gutter);
   border-radius: 28px;
-  background: linear-gradient(115deg, #1d2aa8 0%, #2540c4 50%, #3a5ad8 100%);
+  background: var(--nre-case-blue);
   color: #ffffff;
 }
 .nre-case-outcome__grid {
@@ -1286,10 +1252,11 @@
 .nre-case-google h2 {
   font-size: 50px;
   font-weight: 300;
-  color: #0a58ca;
+  color: #111827;
   line-height: 1.2;
   margin: 0 0 10px;
-  max-width: 760px;
+  max-width: none;
+  white-space: nowrap;
 }
 .nre-case-google__sub {
   font-size: 16px;
@@ -1339,7 +1306,7 @@
 }
 .nre-case-google__unit {
   font-size: 30px;
-  color: #0a58ca;
+  color: var(--nre-case-blue);
   margin-left: 2px;
 }
 .nre-case-google__big-label {
@@ -1358,7 +1325,7 @@
   display: flex;
   min-height: 136px;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   padding: 24px;
   border-radius: 14px;
   background: var(--nre-case-blue);
@@ -1385,7 +1352,7 @@
   margin: 0 0 28px;
 }
 .nre-case-google__spend strong {
-  color: #0a58ca;
+  color: var(--nre-case-blue);
   font-weight: 700;
 }
 .nre-case-google__linkedin {
@@ -1449,7 +1416,7 @@
   background: #7b9ee6;
 }
 .nre-case-chart__col:has(.nre-case-chart__bar.is-peak) .nre-case-chart__bar {
-  background: #5b87df;
+  background: var(--nre-case-blue);
 }
 .nre-case-chart__peak {
   position: absolute;
@@ -1459,7 +1426,7 @@
   text-align: center;
   font-size: 9px;
   font-weight: 300;
-  color: #3b6fd8;
+  color: var(--nre-case-blue);
 }
 .nre-case-chart__ticks {
   display: grid;
@@ -1516,7 +1483,7 @@
 }
 .nre-case-seo-top__pill {
   display: inline-block;
-  background: #0a58ca;
+  background: var(--nre-case-blue);
   color: #ffffff;
   font-size: 11px;
   font-weight: 300;
@@ -1601,14 +1568,30 @@
   .nre-case .nre-case-google {
     padding: 64px var(--nre-case-gutter);
   }
-  .nre-case-google__hero,
-  .nre-case-google__kpis {
+  .nre-case-google h2 {
+    white-space: normal;
+  }
+  .nre-case-google__hero {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+  .nre-case-google__kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+  }
   .nre-case .nre-case-google__kpis > div {
-    min-height: 136px;
-    padding: 24px;
+    min-height: 0;
+    padding: 18px 16px;
+    border-radius: 12px;
+  }
+  .nre-case .nre-case-google__kpis .nre-case-google__kpi {
+    font-size: 22px;
+  }
+  .nre-case .nre-case-google__kpi-label {
+    font-size: 13px;
+    line-height: 1.35;
+    margin-top: 6px;
   }
   .nre-case-seo-top__inner {
     grid-template-columns: 1fr;
@@ -1700,8 +1683,8 @@
 .nre-case-mini__icon {
   display: flex;
   align-self: flex-start;
-  color: #0a58ca;
-  border: 1px solid #0a58ca;
+  color: var(--nre-case-blue);
+  border: 1px solid var(--nre-case-blue);
   border-radius: 50%;
   width: 28px;
   height: 28px;
@@ -1844,7 +1827,7 @@
 .nre-case-social h2 {
   font-size: 50px;
   font-weight: 300;
-  color: #0a58ca;
+  color: #111827;
   line-height: 1.2;
   margin: 0 0 10px;
   max-width: 780px;
@@ -1938,7 +1921,7 @@
   width: 136px;
   height: 136px;
   border-radius: 9999px;
-  background: #0038a8;
+  background: var(--nre-case-blue);
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -1986,7 +1969,7 @@
   margin: 0;
 }
 .nre-case-linkedin-band__strip {
-  background: linear-gradient(135deg, #1652c5 0%, #0e44b3 100%);
+  background: var(--nre-case-blue);
   padding: 48px var(--nre-case-gutter);
   color: #ffffff;
 }
@@ -2188,7 +2171,7 @@
 }
 .nre-case-brand-badge {
   margin-bottom: 24px;
-  background: #0047b3;
+  background: var(--nre-case-blue);
   color: #ffffff;
   padding: 8px 18px;
   font-weight: 800;
@@ -2251,9 +2234,6 @@
   }
 }
 @media (max-width: 768px) {
-  .nre-case .nre-case-forbes {
-    margin-top: 36px;
-  }
   .nre-case .nre-case-hero-outcomes {
     padding: 48px var(--nre-case-gutter) 52px !important;
   }
@@ -2690,6 +2670,11 @@
     grid-template-columns: 1fr;
     gap: 32px;
   }
+  .nre-case .nre-case-seo-lower__charts {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-top: 32px;
+  }
   .nre-case .nre-case-engage {
     height: 200px;
   }
@@ -2847,7 +2832,7 @@
     width: 100%;
     max-width: 300px;
     height: auto;
-    margin: 12px auto 0 auto;
+    margin: 12px auto -68px auto;
   }
 
   /* Section 6: tank photo stacks in reading order, no negative float */
@@ -2875,7 +2860,7 @@
     display: flex;
     flex-direction: column;
     min-height: auto;
-    padding: 44px 20px;
+    padding: 40px 20px;
   }
   .nre-case .nre-case-outcome__grid {
     display: flex;
@@ -2885,25 +2870,30 @@
   .nre-case .nre-case-outcome__left {
     display: contents;
   }
+  .nre-case .nre-case-outcome__value {
+    text-align: center;
+    margin: 0 0 8px;
+  }
+  .nre-case .nre-case-outcome__label {
+    text-align: center;
+    margin: 0 0 28px;
+  }
   .nre-case .nre-case-outcome h2 {
     order: 1;
     margin: 0 0 20px 0;
   }
   .nre-case .nre-case-outcome__copy {
     order: 2;
-    padding-bottom: 0;
+    padding-bottom: 24px;
     position: relative;
     z-index: 2;
-  }
-  .nre-case .nre-case-outcome__copy {
-    padding-bottom: 24px;
   }
   .nre-case .nre-case-outcome__copy .nre-case-body {
     max-width: none;
   }
   .nre-case .nre-case-outcome__grid .nre-case-outcome__copy h2 {
     font-size: 30px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
   }
   .nre-case .nre-case-outcome__crane {
     order: 3;
@@ -2922,6 +2912,13 @@
 
 /* ---------- Meta Ads carousels on mobile: one large card per view ---------- */
 @media (max-width: 767px) {
+  .nre-case .nre-case-peb__inner > .nre-case-carousel,
+  .nre-case .nre-case-tanks__inner > .nre-case-carousel {
+    margin-top: 28px;
+  }
+  .nre-case .nre-case-tanks {
+    padding-top: 40px !important;
+  }
   .nre-case .nre-case-carousel:not(.nre-case-carousel--laptop) .nre-case-carousel__track {
     padding-left: 24px;
     gap: 16px;
@@ -2930,7 +2927,14 @@
     flex: 0 0 calc(100vw - 48px);
     min-width: 0;
   }
-  .nre-case .nre-case-carousel:not(.nre-case-carousel--laptop) .nre-case-carousel__slide img {
+  .nre-case .nre-case-carousel:not(.nre-case-carousel--laptop):not(.nre-case-carousel--tall) .nre-case-carousel__slide img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: contain; /* PEB creatives are 1:1 squares; avoids empty top/bottom letterbox space */
+    background: #ffffff;
+    border-radius: 12px;
+  }
+  .nre-case .nre-case-carousel--tall .nre-case-carousel__slide img {
     width: 100%;
     aspect-ratio: 4 / 5;
     object-fit: contain; /* shows the whole creative, nothing cropped */
@@ -3069,3 +3073,201 @@
   letter-spacing: 0.04em !important;
   margin-bottom: 32px;
 }
+
+@media (max-width: 767px) {
+  .nre-case .nre-case-challenge-card__label,
+  .nre-case .nre-case-phase__label,
+  .nre-case .nre-case-seo-top__inner .nre-case-seo-top__pill,
+  .nre-case .nre-case-social__top .nre-case-social__eyebrow,
+  .nre-case .nre-case-impact-top .nre-case-impact-top__eyebrow {
+    min-height: 28px;
+    padding: 5px 11px;
+    border-radius: 5px;
+    font-size: 11px !important;
+  }
+  .nre-case .nre-case-challenge-card__label,
+  .nre-case .nre-case-seo-top__inner .nre-case-seo-top__pill,
+  .nre-case .nre-case-social__top .nre-case-social__eyebrow,
+  .nre-case .nre-case-impact-top .nre-case-impact-top__eyebrow {
+    margin-bottom: 14px;
+  }
+}
+
+/* Caption under the SEO laptop carousel: larger, left-aligned, spanning the content width */
+.nre-case .nre-case-seo-lower__caption--laptop {
+  font-size: 18px;
+  line-height: 1.55;
+  letter-spacing: -0.02em;
+  text-align: left;
+  max-width: none;
+  margin: 24px 0 0 0; /* the section already supplies the gutter */
+}
+@media (max-width: 767px) {
+  .nre-case .nre-case-seo-lower__caption--laptop {
+    font-size: 16px;
+    margin-left: 0;
+  }
+}
+
+/* More space above "Organic Social Media Performance" */
+.nre-case .nre-case-social__perf-title {
+  margin-top: 56px;
+}
+
+/* Views block sits directly under the intro line instead of floating mid-height beside the rings */
+.nre-case .nre-case-social-lower {
+  padding-top: 24px;
+}
+.nre-case .nre-case-social-lower__inner {
+  align-items: start;
+}
+
+/* Both SEO captions align with the cards and headings above them (the section supplies the gutter) */
+.nre-case .nre-case-seo-lower__caption {
+  margin-left: 0;
+}
+
+/* ---------- Floating sticky section footer ---------- */
+.nre-case .nre-case-sticky-nav {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 999999; /* sits above .bottom-blur-container (z-index: 999998) */
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+  border-radius: 9999px;
+  background: rgba(13, 14, 18, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.24),
+    0 4px 12px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  transform: translate(-50%, 28px) scale(0.97);
+  opacity: 0;
+  pointer-events: none;
+  transition:
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+}
+.nre-case .nre-case-sticky-nav::-webkit-scrollbar {
+  display: none;
+}
+.nre-case .nre-case-sticky-nav.is-visible {
+  transform: translate(-50%, 0) scale(1);
+  opacity: 1;
+  pointer-events: auto;
+}
+.nre-case .nre-case-sticky-nav a {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: rgba(255, 255, 255, 0.74);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 9px 16px;
+  border-radius: 9999px;
+  transition:
+    color 180ms ease,
+    background-color 180ms ease;
+}
+.nre-case .nre-case-sticky-nav a:hover,
+.nre-case .nre-case-sticky-nav a:focus-visible {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+}
+.nre-case .nre-case-sticky-nav a.is-active {
+  color: #0b0d10;
+  background: #ffffff;
+  font-weight: 500;
+}
+.nre-case [id="challenge"],
+.nre-case [id="peb-ads"],
+.nre-case [id="fuel-tank-ads"],
+.nre-case [id="seo"],
+.nre-case [id="social-media"],
+.nre-case [id="impact"] {
+  scroll-margin-top: 24px;
+}
+@media (max-width: 767px) {
+  .nre-case .nre-case-sticky-nav {
+    bottom: 16px;
+    max-width: calc(100vw - 24px);
+    padding: 5px;
+    gap: 2px;
+  }
+  .nre-case .nre-case-sticky-nav a {
+    font-size: 12.5px;
+    padding: 8px 13px;
+  }
+}
+
+/* Forbes feature: text wordmark instead of an image, with "Featured on" stacked below the NRE logo */
+.nre-case .nre-case-forbes {
+  position: relative;
+  display: block;
+  width: auto;
+  max-width: 340px;
+  margin-top: 32px;
+  padding-top: 32px;
+}
+.nre-case .nre-case-forbes::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 1px;
+  background: #e5e7eb;
+}
+@media (max-width: 768px) {
+  .nre-case .nre-case-forbes {
+    margin-top: 24px;
+    padding-top: 24px;
+  }
+}
+.nre-case .nre-case-forbes__feature-link {
+  display: inline-block;
+  color: #0f172a;
+  text-decoration: none;
+  transition: transform 180ms ease;
+}
+.nre-case .nre-case-forbes__feature-link:hover {
+  transform: translateX(4px);
+}
+.nre-case .nre-case-forbes__top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #475569;
+  margin-bottom: 4px;
+}
+.nre-case .nre-case-forbes__feature-link img.nre-case-forbes__nre {
+  display: block;
+  width: 64px;
+  height: auto;
+}
+.nre-case .nre-case-forbes__wordmark {
+  display: block;
+  font-family: "Times New Roman", Times, Georgia, serif;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+}
+
+
