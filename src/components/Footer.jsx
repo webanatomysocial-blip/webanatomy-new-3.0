@@ -182,7 +182,7 @@ export default function Footer() {
                   <strong>UK</strong>
                 </a>
                 <a
-                  href="https://businessanatomy.co.uk/"
+                  href="https://webaxis.co.za"
                   style={{
                     color: "#fff",
                     textDecoration: "none",
