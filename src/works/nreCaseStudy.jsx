@@ -4,7 +4,6 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { FiEye, FiMousePointer, FiTrendingUp, FiKey, FiRadio, FiFileText, FiUser, FiClock } from "react-icons/fi";
 import "../workCss/nreCss/nreCaseStudy.css";
 import heroImg from "../WorkImages/nre/hero.webp";
-import epcImg from "../WorkImages/nre/epc-banner.webp";
 import tankStripImg from "../WorkImages/nre/tank-strip.webp";
 import tankPhotoImg from "../WorkImages/nre/tank-photo.webp";
 import creativeA from "../WorkImages/nre/ad-creative-1.jpeg";
@@ -15,8 +14,6 @@ import geoGridImg from "../WorkImages/nre/ad-creative-3.jpeg";
 import seoChartImg from "../WorkImages/nre/seo-growth-chart.webp";
 import googleChartImg from "../WorkImages/nre/google-chart.jpeg";
 import impactBgImg from "../WorkImages/nre/impact-bg.webp";
-import craneImg from "../WorkImages/nre/crane-cutout.webp";
-import pebImg from "../WorkImages/nre/peb-cutout.webp";
 import seoBannerImg from "../WorkImages/nre/seo-steel-coils.webp";
 import tankCutoutImg from "../WorkImages/nre/tank-cutout.webp";
 import impactRoofBgImg from "../WorkImages/nre/impact-roof-bg.webp";
@@ -25,8 +22,6 @@ import seoLaptop1 from "../WorkImages/nre/seo-laptop-1.webp";
 import seoLaptop2 from "../WorkImages/nre/seo-laptop-2.webp";
 import seoLaptop3 from "../WorkImages/nre/seo-laptop-3.webp";
 import seoLaptop4 from "../WorkImages/nre/seo-laptop-4.webp";
-import craneTankCutoutImg from "../WorkImages/nre/crane-tank-cutout.webp";
-import pebTrussCutoutImg from "../WorkImages/nre/peb-truss-cutout.webp";
 import tankCreative1 from "../WorkImages/nre/tank-creative-1.webp";
 import tankCreative2 from "../WorkImages/nre/tank-creative-2.webp";
 import tankCreative3 from "../WorkImages/nre/tank-creative-3.webp";
@@ -45,7 +40,6 @@ import localMapImg from "../WorkImages/nre/local-rankings-geogrid.webp";
  * ------------------------------------------------------------------ */
 export const NRE_ASSETS = {
   hero: heroImg,
-  epcBanner: epcImg,
   tankStrip: tankStripImg,
   tankPhoto: tankPhotoImg,
   pebAdCreatives: [
@@ -69,8 +63,6 @@ export const NRE_ASSETS = {
   seoTankEngagement: tankEngageImg,
   seoGrowthChart: seoChartImg,
   seoLocalRankingsMap: localMapImg,
-  outcomeCraneCutout: craneTankCutoutImg, // transparent crane + tank cutout supplied by client
-  outcomePebCutout: pebTrussCutoutImg, // transparent PEB truss cutout supplied by client
   laptopSerp: laptopImg,
   geoGrid: geoGridImg,
   seoChart: seoChartImg,
@@ -79,7 +71,6 @@ export const NRE_ASSETS = {
   impactRoofBackdrop: impactRoofBgImg, // full-bleed PEB roof backdrop supplied by client
   nreLogo: nreLogoImg, // NRE brand logo supplied by client
   liveSiteUrl: "https://nreindustries.com/",
-  epcVideoId: "mmiRJgR541Y", // Section 3 looping background video
   challengeTankCutout: tankCutoutImg, // transparent cutout supplied by client
 };
 
@@ -264,7 +255,7 @@ const PEB_PHASES = [
       "We began with Meta Ads, allocating an initial daily budget of ₹600.",
       "The first campaigns used video and single-image creatives to reach C-level executives, structural engineers and professionals interested in construction and development.",
       "We introduced Meta instant forms with basic qualification questions to understand incoming project requirements.",
-      "The campaigns started generating enquiries at an initial cost per lead of approximately ₹176. However, the enquiry data revealed a gap that many prospects were looking for PEB structures below 5,000 sq. ft., which did not align with the preferred project requirements.",
+      "The campaigns started generating enquiries at an initial cost per lead of approximately ₹218. However, the enquiry data revealed a gap that many prospects were looking for PEB structures below 5,000 sq. ft., which did not align with the preferred project requirements.",
       "The initial challenge was not lead generation but lead relevance.",
       "This helped us identify that interest-based targeting alone was not enough. We needed to qualify prospects based on their actual project requirements.",
     ],
@@ -298,25 +289,28 @@ function PebPhases() {
   const current = PEB_PHASES[active];
   return (
     <div className="nre-case-phase">
-      <div className="nre-case-phase__card">
-        <div className="nre-case-phase__head">01. PEB STRUCTURES</div>
-        <div role="tablist" aria-label="PEB phases" className="nre-case-phase__tabs">
-          {PEB_PHASES.map((p, i) => (
-            <button
-              key={p.num}
-              type="button"
-              role="tab"
-              aria-selected={i === active}
-              className={`nre-case-phase__tab${i === active ? " is-active" : ""}`}
-              onClick={() => setActive(i)}
-            >
-              <span className="nre-case-phase__num">
-                {p.num}
-                <span className="nre-case-phase__word">Phase</span>
-              </span>
-              <span className="nre-case-phase__title">{p.title}</span>
-            </button>
-          ))}
+      <div className="nre-case-phase__card-wrap">
+        <span className="nre-case-phase__label">Performance Marketing</span>
+        <div className="nre-case-phase__card">
+          <div className="nre-case-phase__head">ADS for PEB STRUCTURES</div>
+          <div role="tablist" aria-label="PEB phases" className="nre-case-phase__tabs">
+            {PEB_PHASES.map((p, i) => (
+              <button
+                key={p.num}
+                type="button"
+                role="tab"
+                aria-selected={i === active}
+                className={`nre-case-phase__tab${i === active ? " is-active" : ""}`}
+                onClick={() => setActive(i)}
+              >
+                <span className="nre-case-phase__num">
+                  {p.num}
+                  <span className="nre-case-phase__word">Phase</span>
+                </span>
+                <span className="nre-case-phase__title">{p.title}</span>
+              </button>
+            ))}
+          </div>
         </div>
       </div>
       <div className="nre-case-phase__panel" key={active} role="tabpanel">
@@ -483,28 +477,66 @@ export default function NRECaseStudy() {
       <section className="nre-case-hero" style={{ backgroundImage: `url(${src(NRE_ASSETS.hero)})` }}>
         <div className="nre-case-hero__scrim" />
         <div className="nre-case-hero__inner">
-          <Eyebrow tone="light">NRE INDUSTRIES LLP // PEB + INDUSTRIAL STORAGE</Eyebrow>
+          <Eyebrow tone="light">
+            <span className="nre-case-hero__brand">NRE Industries</span>
+            <span> // PEB + INDUSTRIAL STORAGE</span>
+          </Eyebrow>
           <h1>
             Driving Business Growth.
             <br />
             Delivering ₹4 Crore in Revenue.
           </h1>
           <p className="nre-case-body">
-            A focused digital growth system built around real project requirements—across paid
+            A focused digital growth system built around real project requirements across paid
             media, search and social.
           </p>
         </div>
       </section>
 
-      {/* 2. Overview & services */}
+      {/* 2. Key outcomes */}
+      <section className="nre-case-hero-outcomes nre-case-white" aria-label="Key campaign outcomes">
+        <div className="nre-case-hero-outcomes__grid">
+          <div className="nre-case-hero-outcomes__item nre-case-hero-outcomes__item--revenue">
+            <p className="nre-case-hero-outcomes__value">₹4 Cr</p>
+            <p className="nre-case-hero-outcomes__label">Revenue from one data<br />centre fuel tank project</p>
+          </div>
+          <div className="nre-case-hero-outcomes__item">
+            <p className="nre-case-hero-outcomes__value">331</p>
+            <p className="nre-case-hero-outcomes__label">Meta Ads leads across PEB<br />and fuel tanks</p>
+          </div>
+          <div className="nre-case-hero-outcomes__item">
+            <p className="nre-case-hero-outcomes__value">30.72%</p>
+            <p className="nre-case-hero-outcomes__label">Share of website visits from<br />organic search</p>
+          </div>
+          <div className="nre-case-hero-outcomes__item">
+            <p className="nre-case-hero-outcomes__value">148,059</p>
+            <p className="nre-case-hero-outcomes__label">Organic social views, up<br />from 26,250</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. Overview & services */}
       <section className="nre-case-overview nre-case-white">
         <div className="nre-case-grid">
           <aside className="nre-case-grid__left">
             <p className="nre-case-services__label nre-case-body">Services Provided</p>
             <div className="nre-case-pills">
-              {["Meta Ads", "Google Ads", "SEO", "Organic Social Media"].map((s) => (
+              {["Performance Marketing", "SEO", "Organic Social Media", "Website"].map((s) => (
                 <span key={s}>{s}</span>
               ))}
+            </div>
+            <div className="nre-case-forbes" aria-label="Featured on Forbes">
+              <a
+                className="nre-case-forbes__nre-link"
+                href="https://pebpro.in/blog/founder-got-featured-on-forbes-india/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Read NRE's Forbes feature"
+              >
+                <img src={src(NRE_ASSETS.nreLogo)} alt="NRE" />
+              </a>
+              <span className="nre-case-forbes__kicker">Featured on</span>
+              <span className="nre-case-forbes__name">Forbes</span>
             </div>
           </aside>
           <div className="nre-case-grid__right">
@@ -537,36 +569,17 @@ export default function NRECaseStudy() {
         </div>
       </section>
 
-      {/* 3. EPC full-bleed banner */}
-      <section
-        className="nre-case-epc"
-        style={{ backgroundImage: `url(${src(NRE_ASSETS.epcBanner)})` }}
-      >
-        <div className="nre-case-epc__video" aria-hidden="true">
-          <iframe
-            src={`https://www.youtube.com/embed/${NRE_ASSETS.epcVideoId}?autoplay=1&mute=1&loop=1&playlist=${NRE_ASSETS.epcVideoId}&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1&iv_load_policy=3&disablekb=1`}
-            title=""
-            allow="autoplay; encrypted-media"
-            tabIndex={-1}
-          />
-        </div>
-        <div className="nre-case-epc__scrim" />
-        <h2>
-          ENGINEERING,
-          <br />
-          PROCUREMENT,
-          <br />
-          CONSTRUCTION.
-        </h2>
-      </section>
-
       {/* 4. The challenge */}
       <section className="nre-case-challenge-wrap">
         <div className="nre-case-challenge-card">
           <div className="nre-case-challenge-card__left">
             <div>
-              <p className="nre-case-eyebrow nre-case-eyebrow--light nre-case-body">The Challenge</p>
-              <h2>Building A Digital Growth Strategy From Scratch.</h2>
+              <span className="nre-case-challenge-card__label">The Challenge</span>
+              <h2>
+                Building A Digital Growth
+                <br />
+                Strategy From Scratch.
+              </h2>
             </div>
             <img
               className="nre-case-challenge-card__tank"
@@ -610,7 +623,7 @@ export default function NRECaseStudy() {
                 ["PEB Structures - 30 June 2026", "40", "₹16,944.39", "₹423.61"],
                 ["PEB Structures - 10 Aug 2026", "102", "₹33,105.43", "₹324.56"],
               ]}
-              total={["Total", "251", "₹69,078.32", "₹271.23"]}
+              total={["Total", "251", "₹71,378.32", "₹284.4"]}
             />
             <p className="nre-case-perf__caption nre-case-body">
               Across the campaigns, the strategy evolved from broad interest-based targeting to more
@@ -626,7 +639,7 @@ export default function NRECaseStudy() {
       {/* 6. 02 Underground fuel tanks */}
       <section className="nre-case-tanks">
         <div className="nre-case-tanks__inner">
-          <p className="nre-case-tanks__eyebrow nre-case-body">02. Underground Fuel Tanks</p>
+          <p className="nre-case-tanks__eyebrow nre-case-body">ADS for Underground Fuel Tanks</p>
           <div className="nre-case-tanks__card">
             <img
               className="nre-case-tanks__photo"
@@ -671,41 +684,27 @@ export default function NRECaseStudy() {
         <div className="nre-case-outcome__banner">
           <div className="nre-case-outcome__grid">
             <div className="nre-case-outcome__left">
-              <h2>The Business Outcome: ₹4 Crore in Revenue</h2>
-              <img
-                className="nre-case-outcome__crane"
-                src={src(NRE_ASSETS.outcomeCraneCutout)}
-                alt=""
-                aria-hidden="true"
-              />
+              <p className="nre-case-outcome__value">₹4 Cr</p>
+              <p className="nre-case-outcome__label">Revenue for NRE</p>
             </div>
             <div className="nre-case-outcome__copy">
+              <h2>The Business Outcome</h2>
               <p className="nre-case-body">
                 A significant business outcome emerged from NRE&apos;s Underground fuel tank business: a data
                 centre project requiring a double-insulated HSD (High-Speed Diesel) tank generated ₹4
                 crore in revenue for NRE.
               </p>
-              <p className="nre-case-body">The customer&apos;s identity is withheld for confidentiality.</p>
-              <p className="nre-case-body">
-                This outcome highlights the importance of understanding specialised industrial
-                requirements and aligning product communication with the needs of the businesses being
-                targeted.
-              </p>
+              <p className="nre-case-body nre-case-outcome__confidentiality">The customer&apos;s identity is withheld for confidentiality.</p>
+              <p className="nre-case-body">This outcome highlights the importance of understanding specialised industrial requirements and aligning product communication with the needs of the businesses being targeted.</p>
             </div>
           </div>
-          <img
-            className="nre-case-outcome__pebs"
-            src={src(NRE_ASSETS.outcomePebCutout)}
-            alt=""
-            aria-hidden="true"
-          />
         </div>
       </section>
 
       {/* 8. Google Ads & LinkedIn */}
       <section className="nre-case-google">
         <div className="nre-case-google__inner">
-          <p className="nre-case-google__eyebrow nre-case-body">03. Google Ads &amp; LinkedIn</p>
+          <p className="nre-case-google__eyebrow nre-case-body">Google Ads &amp; LinkedIn</p>
           <h2>Exploring Additional Acquisition Channels</h2>
           <p className="nre-case-google__sub nre-case-body">Exploring Additional Digital Advertising Opportunities</p>
           <p className="nre-case-body">
@@ -753,11 +752,11 @@ export default function NRECaseStudy() {
                 <span className="nre-case-google__kpi"><CountUp to={565} prefix="₹" run={googleRun} /></span>
                 <span className="nre-case-google__kpi-label">average cost per recorded conversion</span>
               </div>
+              <div>
+                <span className="nre-case-google__kpi"><CountUp to={52000} prefix="₹" run={googleRun} /></span>
+                <span className="nre-case-google__kpi-label">Approximately in Advertising Spend</span>
+              </div>
             </div>
-
-            <p className="nre-case-google__spend nre-case-body">
-              Approximately <strong><CountUp to={52000} prefix="₹" run={googleRun} /></strong> in Advertising Spend
-            </p>
           </div>
 
           <div className="nre-case-google__linkedin">
@@ -785,7 +784,7 @@ export default function NRECaseStudy() {
           <div className="nre-case-seo-top__scrim" />
           <div className="nre-case-seo-top__inner">
             <div className="nre-case-seo-top__left">
-              <span className="nre-case-seo-top__pill">04. SEO</span>
+              <span className="nre-case-seo-top__pill">SEO</span>
               <h2>Strengthening Organic Search Visibility</h2>
               <p className="nre-case-seo-top__sub nre-case-body">Building a Stronger Presence Across Industrial Search Terms</p>
             </div>
@@ -893,8 +892,11 @@ export default function NRECaseStudy() {
           </p>
 
           <div className="nre-case-seo-lower__charts">
-            <div className="nre-case-chart-card nre-case-chart-card--dark">
-              <img src={src(NRE_ASSETS.seoGrowthChart)} alt="PEB PRO overall SEO growth chart" />
+            <div>
+              <p className="nre-case-seo-lower__label nre-case-body">Overall SEO Growth:</p>
+              <div className="nre-case-chart-card nre-case-chart-card--dark">
+                <img src={src(NRE_ASSETS.seoGrowthChart)} alt="PEB PRO overall SEO growth chart" />
+              </div>
             </div>
             <div>
               <p className="nre-case-seo-lower__label nre-case-body">Local rankings:</p>
@@ -909,7 +911,7 @@ export default function NRECaseStudy() {
       {/* 10. Organic social: top block */}
       <section className="nre-case-white nre-case-social">
         <div className="nre-case-social__top">
-          <p className="nre-case-social__eyebrow nre-case-body">05. Organic Social Media</p>
+          <p className="nre-case-social__eyebrow nre-case-body">Organic Social Media</p>
           <h2>Building Visibility And Industry Credibility</h2>
           <p className="nre-case-social__sub nre-case-body">Turning Engineering Expertise into Consistent Digital Communication</p>
           <p className="nre-case-body">
@@ -981,11 +983,11 @@ export default function NRECaseStudy() {
 
       {/* 10 (lower). Organic LinkedIn performance */}
       <section className="nre-case-linkedin-band" ref={linkedinRef}>
-        <div className="nre-case-linkedin-band__head">
-          <h3>Organic LinkedIn Performance</h3>
-        </div>
         <div className="nre-case-linkedin-band__strip">
           <div className="nre-case-linkedin-band__inner">
+            <div className="nre-case-linkedin-band__head">
+              <h3>Organic LinkedIn Performance</h3>
+            </div>
             <p className="nre-case-linkedin-band__date nre-case-body">
               Between <strong><em>December 2025 and 14 October 2026</em></strong>, the LinkedIn presence recorded:
             </p>
@@ -1086,7 +1088,7 @@ export default function NRECaseStudy() {
       >
         <div className="nre-case-impact-card-section__inner">
           <div className="nre-case-impact-card">
-            <h3>WHAT MADE THE DIFFERENCE?</h3>
+            <h3>HOW WE MADE THE DIFFERENCE?</h3>
             <p className="nre-case-body">The most important part of the process was understanding why certain enquiries were not progressing.</p>
             <p className="nre-case-body">
               By working closely with NRE&apos;s team, we identified gaps in project-size requirements, refined audience
