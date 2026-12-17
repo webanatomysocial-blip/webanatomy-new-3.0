@@ -1,4 +1,5 @@
 import ContactClient from "./ContactClient";
+import ContactFloatingButtons from "@/components/ContactFloatingButtons";
 
 export const metadata = {
   title: "Contact Web Anatomy | Let's Build Something Great",
@@ -7,5 +8,10 @@ export const metadata = {
 };
 
 export default function ContactPage() {
-  return <ContactClient />;
+  return (
+    <>
+      <ContactClient />
+      <ContactFloatingButtons />
+    </>
+  );
 }
