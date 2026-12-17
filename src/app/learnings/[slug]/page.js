@@ -30,9 +30,9 @@ async function fetchPost(slug) {
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const post = await fetchPost(slug);
-  if (!post) return { title: "Learning | Webana tomy" };
+  if (!post) return { title: "Learning | Webanatomy" };
   return {
-    title: `${post.title} | Webanatomy`,
+    title: post.title,
     description: post.meta_description || post.excerpt || "",
   };
 }

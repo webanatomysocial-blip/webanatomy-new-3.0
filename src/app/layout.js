@@ -11,10 +11,7 @@ const inter = localFont({
 });
 
 export const metadata = {
-  title: {
-    default: "Webanatomy — Design, Engineering & Growth Agency",
-    template: "%s | Webanatomy",
-  },
+  title: "Webanatomy — Design, Engineering & Growth Agency",
   description:
     "Webanatomy is a design and engineering agency that builds digital experiences for brands — driving real growth across India, the UK and Europe.",
   metadataBase: new URL("https://webanatomy.in"),

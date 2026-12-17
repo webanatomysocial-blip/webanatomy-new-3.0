@@ -32,7 +32,7 @@ export async function generateMetadata({ params }) {
   const post = await fetchPost(slug);
   if (!post) return { title: "Blog | Webanatomy" };
   return {
-    title: `${post.title} | Webanatomy`,
+    title: post.title,
     description: post.meta_description || post.excerpt || "",
   };
 }
