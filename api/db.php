@@ -4,6 +4,8 @@
 ini_set('display_errors', 0);
 ini_set('log_errors', 1);
 error_reporting(E_ALL);
+// Keep admin sessions alive for a working day instead of PHP's 24-minute default.
+ini_set('session.gc_maxlifetime', 28800);
 // Setup headers for CORS if needed during local dev (if React and PHP are on different ports)
 if (isset($_SERVER['HTTP_ORIGIN'])) {
     header("Access-Control-Allow-Origin: {$_SERVER['HTTP_ORIGIN']}");

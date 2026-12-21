@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import "@/css/admin.css";
+import { adminFetch } from "./adminFetch";
 
 const API = process.env.NEXT_PUBLIC_API_URL || "";
 
@@ -36,7 +37,7 @@ export default function AdminDashboard() {
         activeTab === "trash"
           ? `${API}/api/posts.php?include_trash=true&include_drafts=true`
           : `${API}/api/posts.php?include_drafts=true`;
-      const res = await fetch(url, { credentials: "include" });
+      const res = await adminFetch(url, { credentials: "include" });
       const data = await res.json();
       if (data.status === "success") {
         setPosts(data.data);
@@ -60,7 +61,7 @@ export default function AdminDashboard() {
   const handleDelete = async (id) => {
     if (!window.confirm("Move this post to trash?")) return;
     try {
-      const res = await fetch(`${API}/api/posts.php?id=${id}`, {
+      const res = await adminFetch(`${API}/api/posts.php?id=${id}`, {
         method: "DELETE",
         credentials: "include",
       });
@@ -73,7 +74,7 @@ export default function AdminDashboard() {
   const handlePermDelete = async (id) => {
     if (!window.confirm("Permanently delete this post? This cannot be undone.")) return;
     try {
-      const res = await fetch(`${API}/api/posts.php?id=${id}&permanent=true`, {
+      const res = await adminFetch(`${API}/api/posts.php?id=${id}&permanent=true`, {
         method: "DELETE",
         credentials: "include",
       });
@@ -85,7 +86,7 @@ export default function AdminDashboard() {
 
   const handleRestore = async (id) => {
     try {
-      const res = await fetch(`${API}/api/posts.php`, {
+      const res = await adminFetch(`${API}/api/posts.php`, {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         credentials: "include",

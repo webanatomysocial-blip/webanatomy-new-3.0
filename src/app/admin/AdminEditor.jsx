@@ -5,6 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import "@/css/admin.css";
+import { adminFetch } from "./adminFetch";
 
 const QuillEditor = dynamic(() => import("./QuillEditorWrapper"), { ssr: false });
 
@@ -51,7 +52,7 @@ function EditorInner() {
     setAuthorized(true);
 
     if (id) {
-      fetch(`${API}/api/posts.php?post_id=${id}&include_drafts=true`, { credentials: "include" })
+      adminFetch(`${API}/api/posts.php?post_id=${id}&include_drafts=true`, { credentials: "include" })
         .then((r) => r.json())
         .then((data) => {
           if (data.status === "success" && data.data) {
@@ -87,7 +88,7 @@ function EditorInner() {
     body.append("image", file);
     body.append("type", "featured");
     try {
-      const res = await fetch(`${API}/api/upload_blog_image.php`, { method: "POST", credentials: "include", body });
+      const res = await adminFetch(`${API}/api/upload_blog_image.php`, { method: "POST", credentials: "include", body });
       const text = await res.text();
       let data;
       try { data = JSON.parse(text); } catch {
@@ -113,7 +114,7 @@ function EditorInner() {
     body.append("image", file);
     body.append("type", "content");
     try {
-      const res = await fetch(`${API}/api/upload_blog_image.php`, { method: "POST", credentials: "include", body });
+      const res = await adminFetch(`${API}/api/upload_blog_image.php`, { method: "POST", credentials: "include", body });
       const data = await res.json();
       if (data.status === "success") {
         const tag = `<br/><img src="${data.path}" alt="Content Image" style="max-width:100%;height:auto;" /><br/>`;
@@ -145,7 +146,7 @@ function EditorInner() {
       const payload = { ...formData, content: doc.body.innerHTML };
       if (id) payload.id = id;
 
-      const res = await fetch(`${API}/api/posts.php`, {
+      const res = await adminFetch(`${API}/api/posts.php`, {
         method: id ? "PUT" : "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "include",

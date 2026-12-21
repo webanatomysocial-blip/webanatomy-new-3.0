@@ -3,6 +3,7 @@ import React, { useEffect, useRef, useState } from "react";
 import "@/css/blog-post.css";
 import { FiFacebook, FiLinkedin } from "react-icons/fi";
 import ShareButton from "./ShareButton";
+import BlogCta from "./BlogCta";
 import Link from "next/link";
 
 const BlogLayout = ({ category = "BLOG", title, content, image, recentPosts }) => {
@@ -73,7 +74,7 @@ const BlogLayout = ({ category = "BLOG", title, content, image, recentPosts }) =
         <div className="pod-sticky-header">
           <div className="pod-header-content">
             <div className="pod-header-title">
-              {category}{" "}
+              {sectionLabel}{" "}
               <span style={{ margin: "0 10px", color: "#ccc" }}>|</span>{" "}
               {title}
             </div>
@@ -124,6 +125,7 @@ const BlogLayout = ({ category = "BLOG", title, content, image, recentPosts }) =
           <div className="pod-body">{content}</div>
         </div>
       </div>
+      <BlogCta />
     </div>
   );
 };

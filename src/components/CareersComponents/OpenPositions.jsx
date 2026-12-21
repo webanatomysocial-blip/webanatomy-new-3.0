@@ -62,7 +62,23 @@ const JOBS = [
   }
 ];
 
-export default function OpenPositions() {
+// Map a Loooped job onto our card; empty descriptions fall back to our own copy for that role.
+function fromLoooped(j) {
+  const type = j.employment_type || "";
+  const exp = j.experience && j.experience !== type ? ` · ${j.experience}` : "";
+  return {
+    id: j.id,
+    title: j.title,
+    tags: [j.location && j.location !== "On-site" ? j.location : "On-site · Hyderabad", type + exp].filter(Boolean),
+    desc: j.description || JOBS.find((f) => f.applyUrl.endsWith(`/${j.slug}`))?.desc || "",
+    applyUrl: j.apply_url || `https://loooped.in/careers/${j.slug}`,
+  };
+}
+
+export default function OpenPositions({ jobs: apiJobs }) {
+  // Hard-coded list is only a fallback for when the Loooped API is unreachable.
+  const jobs = apiJobs ? apiJobs.map(fromLoooped) : JOBS;
+
   return (
     <section className="openpos-section" id="open-positions">
       <div className="openpos-container">
@@ -72,11 +88,11 @@ export default function OpenPositions() {
           <div className="openpos-header-left">
             <h2 className="head-text openpos-title">Open Positions</h2>
             <p className="openpos-subtitle">
-              Eight roles. One team. Find where you fit.
+              {jobs.length} {jobs.length === 1 ? "role" : "roles"}. One team. Find where you fit.
             </p>
           </div>
           <div className="openpos-header-right">
-            <span className="openpos-badge">{JOBS.length} Open Roles</span>
+            <span className="openpos-badge">{jobs.length} Open Roles</span>
           </div>
         </div>
 
@@ -85,7 +101,7 @@ export default function OpenPositions() {
 
         {/* Jobs List */}
         <div className="openpos-list">
-          {JOBS.map((job) => (
+          {jobs.map((job) => (
             <div key={job.id} className="openpos-item">
               <div className="openpos-item-left">
                 {/* Title & Tags Row */}
@@ -98,7 +114,7 @@ export default function OpenPositions() {
                   </div>
                 </div>
                 {/* Description */}
-                <p className="openpos-item-desc">{job.desc}</p>
+                {job.desc && <p className="openpos-item-desc">{job.desc}</p>}
               </div>
 
               {/* Apply Button */}
