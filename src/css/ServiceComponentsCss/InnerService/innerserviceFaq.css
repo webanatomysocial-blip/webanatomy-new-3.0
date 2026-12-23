@@ -16,8 +16,8 @@
 /* HEADER */
 .service-faq-header {
     display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
     margin-bottom: 50px;
 }
 
@@ -162,12 +162,6 @@
 
 /* MOBILE */
 @media (max-width: 768px) {
-
-    .service-faq-header {
-        align-items: flex-start;
-        gap: 8px;
-        flex-direction: column-reverse;
-    }
 
     .service-faq-grid {
         grid-template-columns: 1fr;

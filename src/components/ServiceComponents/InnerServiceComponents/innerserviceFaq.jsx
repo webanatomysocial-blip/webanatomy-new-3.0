@@ -27,11 +27,11 @@ export default function InnerServiceFaq({ faqdata = [] }) {
             <div className="service-faq-container">
 
                 {/* Header Section */}
-                <div className="Service-Faq-header">
+                <div className="service-faq-header">
 
                     <div
                         className="service-about-icon"
-                        style={{ paddingTop: "10px" }}
+                         
                     >
                         <PiSparkleFill size={16} color="#000" />
                     </div>
@@ -52,7 +52,7 @@ export default function InnerServiceFaq({ faqdata = [] }) {
                         return (
                             <div
                                 key={faq.id}
-                                className={`faq-card ${isOpen ? "is-open" : ""}`}
+                                className={`service-faq-card ${isOpen ? "is-open" : ""}`}
                                 onClick={() => toggleFaq(faq.id)}
                             >
 
@@ -79,7 +79,7 @@ export default function InnerServiceFaq({ faqdata = [] }) {
                                         strokeWidth="3.5"
                                         strokeLinecap="round"
                                         strokeLinejoin="round"
-                                        className="faq-svg-icon"
+                                        className="service-faq-svg-icon"
                                     >
                                         {isOpen ? (
                                             <line
