@@ -22,9 +22,9 @@ export default function LayoutShell({ children }) {
         children
       ) : (
         <LenisProvider>
-          <Header />
+          {/* <Header /> */}
           {children}
-          <Footer />
+          {/* <Footer /> */}
           <CursorFollower />
         </LenisProvider>
       )}

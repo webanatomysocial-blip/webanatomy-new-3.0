@@ -23,6 +23,37 @@ import "@/css/CaseStudiesSection.css";
 import BlogsSection from "@/components/BlogComponents/BlogsSection";
 
 import ClientsRecognition from "@/components/AboutComponents/ClientsRecognition";
+import image1 from '@/assets/images/OurProcess/1.png';
+import image2 from '@/assets/images/OurProcess/2.png';
+import image3 from '@/assets/images/OurProcess/3.png';
+import image4 from '@/assets/images/OurProcess/4.png';
+
+const processData = [
+    {
+        id: "01",
+        title: "Discover & Question",
+        desc: "Every project begins with the right questions. We understand your business and identify what needs to be solved.",
+        imgUrl: image1
+    },
+    {
+        id: "02",
+        title: "Strategise & Design",
+        desc: "We define the strategy and design the experience based on your users and goals.",
+        imgUrl: image2
+    },
+    {
+        id: "03",
+        title: "Build & Engineer",
+        desc: "Our engineering team brings the design to life with precision and care.",
+        imgUrl: image3
+    },
+    {
+        id: "04",
+        title: "Launch & Grow",
+        desc: "We track performance and continuously improve your digital product.",
+        imgUrl: image4
+    }
+];
 
 export default function Home() {
   // Reverse the array to get descending order and take only the first 4
@@ -61,7 +92,7 @@ export default function Home() {
       </section>
       <OurServices />
 
-      <OurProcess />
+      <OurProcess processSteps={processData} />
       <OurPerspective />
       <FeaturesSection />
       <WhatWeDo />

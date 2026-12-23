@@ -1,0 +1,26 @@
+.banner-marquee{
+ width: 100%;
+  overflow: hidden;
+  padding: 0 0 20px 0;
+  display: flex;
+  align-items: center;
+}
+.marquee-section{
+  display: flex;
+  white-space: nowrap;
+  gap: 24px;
+}
+
+.marquee-speed {
+  animation: scroll-right 40s linear infinite;
+}
+.banner-marquee-text{
+ font-family: "Inter", sans-serif;
+  font-size: 140px;
+  font-weight: 400;
+  color: #ffffff;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  padding-right: 40px; /* Space between repeated words */
+  white-space: nowrap;
+}

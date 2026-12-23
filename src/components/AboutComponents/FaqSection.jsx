@@ -42,7 +42,7 @@ const FAQ_DATA = [
   },
 ];
 
-export default function FaqSection() {
+export default function FaqSection({faqdata}) {
   // Store open card IDs. Using a Set/object allows opening multiple FAQs at once
   const [openIds, setOpenIds] = useState(() => {
     const initialOpen = FAQ_DATA.find((faq) => faq.defaultOpen);

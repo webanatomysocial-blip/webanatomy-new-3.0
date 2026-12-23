@@ -3,7 +3,7 @@
 import React, { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import gsap from "gsap";
-import "../css/MultiImagesCTA.css"; 
+import "../css/MultiImagesCTA.css";
 
 const MathUtils = {
   lerp: (a, b, n) => (1 - n) * a + n * b,
@@ -21,7 +21,12 @@ import cta8 from "@/assets/images/cta/WhatsApp Image 2026-06-06 at 10.32.39 AM (
 
 import { SiOpenai, SiAnthropic } from "react-icons/si";
 
-export default function MultiImagesCTA({ aiPrompt = "What can you tell me about the company Web Anatomy?" }) {
+export default function MultiImagesCTA({
+  aiPrompt = "What can you tell me about the company Web Anatomy?",
+  heading,
+  para,
+  showtext = true
+}) {
   const router = useRouter();
   const containerRef = useRef(null);
   const imagesRef = useRef([]);
@@ -40,12 +45,12 @@ export default function MultiImagesCTA({ aiPrompt = "What can you tell me about 
     const handleMouseMove = (ev) => {
       screenMousePos = { x: ev.clientX, y: ev.clientY };
     };
-    
+
     window.addEventListener("mousemove", handleMouseMove);
 
     let imgPosition = 0;
     let zIndexVal = 1;
-    let threshold = 150; 
+    let threshold = 150;
     let animationFrameId;
 
     const render = () => {
@@ -59,11 +64,11 @@ export default function MultiImagesCTA({ aiPrompt = "What can you tell me about 
         );
 
         if (isHovering) {
-          mousePos = { 
-            x: screenMousePos.x - rect.left, 
-            y: screenMousePos.y - rect.top 
+          mousePos = {
+            x: screenMousePos.x - rect.left,
+            y: screenMousePos.y - rect.top
           };
-          
+
           if (!wasHovering) {
             // Just entered the container, initialize positions to prevent huge initial distance jump
             lastMousePos = { x: mousePos.x, y: mousePos.y };
@@ -118,24 +123,24 @@ export default function MultiImagesCTA({ aiPrompt = "What can you tell me about 
         x: cacheMousePos.x - imgWidth / 2,
         y: cacheMousePos.y - imgHeight / 2
       }, 0)
-      .to(img, {
-        duration: 0.9,
-        ease: "expo.out",
-        scale: 1,
-        filter: "blur(0px)",
-        x: mousePos.x - imgWidth / 2,
-        y: mousePos.y - imgHeight / 2
-      }, 0)
-      .to(img, {
-        duration: 1,
-        ease: "power4.out",
-        opacity: 0
-      }, 0.4)
-      .to(img, {
-        duration: 1,
-        ease: "power4.out",
-        scale: 0.5
-      }, 0.4);
+        .to(img, {
+          duration: 0.9,
+          ease: "expo.out",
+          scale: 1,
+          filter: "blur(0px)",
+          x: mousePos.x - imgWidth / 2,
+          y: mousePos.y - imgHeight / 2
+        }, 0)
+        .to(img, {
+          duration: 1,
+          ease: "power4.out",
+          opacity: 0
+        }, 0.4)
+        .to(img, {
+          duration: 1,
+          ease: "power4.out",
+          scale: 0.5
+        }, 0.4);
     };
 
     animationFrameId = requestAnimationFrame(render);
@@ -168,24 +173,40 @@ export default function MultiImagesCTA({ aiPrompt = "What can you tell me about 
             loading="lazy"
           />
         ))}
-        <span className="micta-content__title" style={{ zIndex: 10000, pointerEvents: "none", color: "#000"}}>Let's Talk</span>
-       
+        <div
+          className="micta-content__title"
+          style={{
+            zIndex: 10000,
+            pointerEvents: "none",
+            color: "#000"
+          }}
+        >
+          {showtext ? (
+            <span>Let's Talk</span>
+          ) : (
+            <div>
+              <h2 className="head-text ">{heading}</h2>
+              <p className="paragraph-text">{para}</p>
+            </div>
+          )}
+        </div>
+
       </div>
-        <div className="micta-ask-section">
+      <div className="micta-ask-section">
         <h4 className="micta-ask-title">Ask ChatGPT And Claude About Web Anatomy</h4>
         <div className="micta-ask-buttons">
-          <button 
+          <button
             className="micta-btn micta-btn--claude"
             onClick={() => {
               window.open(`https://claude.ai/new?q=${encodeURIComponent(aiPrompt)}`, "_blank");
             }}
           >
             <SiAnthropic size={30} className="claude-icon" />
-           <span>
-            Claude
-            </span> 
+            <span>
+              Claude
+            </span>
           </button>
-          <button 
+          <button
             className="micta-btn micta-btn--chatgpt"
             onClick={() => {
               window.open(`https://chatgpt.com/?q=${encodeURIComponent(aiPrompt)}`, "_blank");
@@ -194,12 +215,12 @@ export default function MultiImagesCTA({ aiPrompt = "What can you tell me about 
             <SiOpenai size={30} className="chatgpt-icon" />
             <span>
               ChatGPT
-              </span>
+            </span>
           </button>
         </div>
       </div>
 
-     
+
     </>
   );
 }

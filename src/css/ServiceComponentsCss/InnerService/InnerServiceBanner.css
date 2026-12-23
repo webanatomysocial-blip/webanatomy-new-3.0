@@ -1,0 +1,58 @@
+.banner-video{
+      position: relative;
+  width: 100%;
+  height: 100vh;
+
+  background-color: var(--black);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+
+}
+.inner-service-banner{
+        position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+.banner-heading{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: flex-end;
+    padding-bottom: 100px;
+  gap:10px;
+}
+.banner-para{
+    align-items: end;
+    font-size: 22px;
+    font-weight: 300;
+    color: white;
+    z-index: 2;
+    text-align: center;
+
+}
+.banner-icon{
+    display: flex;
+    z-index: 2;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 10px;
+    animation: bounce 1s infinite alternate;
+}
+@keyframes bounce{
+   0% {
+      transform:translateY(0)  
+    }
+    100%{
+    transform:translateY(20px)
+    }
+}
+.arrow-icon{
+
+    width: 35px;
+    height: 35px;
+    
+}

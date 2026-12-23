@@ -1,0 +1,21 @@
+.Innerservice-about{
+    width: 100%;
+    display: flex;
+    background-color: white;
+    padding: 100px 75px;
+    justify-content: space-between;
+    gap:50px;
+}
+.left-Innerservice-about{
+ display: flex;   
+ width:50%;
+    gap: 10px;
+
+}
+.right-Innerservice-about{
+     width:50%;
+}
+.about-icon{
+    width:10px;
+    height: 10px;
+}

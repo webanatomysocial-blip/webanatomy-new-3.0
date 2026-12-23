@@ -1,0 +1,247 @@
+
+/* MAIN SECTION */
+.service-faq-section {
+    width: 100%;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 100px 75px 120px 75px;
+    box-sizing: border-box;
+}
+
+.service-faq-container {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* HEADER */
+.service-faq-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+/* FAQ GRID */
+.service-faq-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    width: 100%;
+}
+
+/* FAQ CARD */
+.service-faq-card {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    padding: 32px;
+    border-radius: 6px;
+    box-sizing: border-box;
+    background-color: #f2f2f2;
+    cursor: pointer;
+    overflow: hidden;
+
+    transition:
+        background-color 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        transform 0.3s ease;
+}
+
+.service-faq-card:hover {
+    transform: translateY(-2px);
+}
+
+.service-faq-card.is-open {
+    background-color: #ffdd00;
+}
+
+/* TEXT CONTAINER */
+.service-faq-text-container {
+    position: relative;
+    width: 100%;
+    height: 180px;
+}
+
+/* QUESTION */
+.service-faq-question-text {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #000000;
+    margin: 0;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    opacity: 1;
+    transform: translateY(0);
+
+    transition:
+        opacity 0.35s ease,
+        transform 0.35s ease;
+
+    pointer-events: none;
+}
+
+.service-faq-card.is-open .service-faq-question-text {
+    opacity: 0;
+    transform: translateY(-20px);
+}
+
+/* ANSWER */
+.service-faq-answer-text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #000000;
+    margin: 0;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    opacity: 0;
+    transform: translateY(20px);
+
+    transition:
+        opacity 0.4s cubic-bezier(0.25, 1, 0.5, 1),
+        transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+
+    pointer-events: none;
+}
+
+.service-faq-card.is-open .service-faq-answer-text {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+/* ICON BUTTON */
+.service-faq-icon-btn {
+    position: absolute;
+    bottom: 32px;
+    right: 32px;
+
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    background-color: #000000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 5;
+
+    transition:
+        transform 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.service-faq-card:hover .service-faq-icon-btn {
+    transform: scale(1.08);
+}
+
+/* SVG ICON */
+.service-faq-svg-icon {
+    width: 14px;
+    height: 14px;
+    color: #ffdd00;
+    stroke-width: 3.5;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .service-faq-section {
+        padding: 80px 40px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+    .service-faq-header {
+        align-items: flex-start;
+        gap: 8px;
+        flex-direction: column-reverse;
+    }
+
+    .service-faq-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .service-faq-card {
+        height: auto;
+        min-height: 200px;
+        padding: 32px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+    }
+
+    .service-faq-text-container {
+        height: auto;
+        position: relative;
+        padding-bottom: 40px;
+    }
+
+    .service-faq-question-text {
+        position: relative;
+        opacity: 1;
+        transform: none !important;
+        pointer-events: auto;
+        transition: opacity 0.3s ease;
+    }
+
+    .service-faq-card.is-open .service-faq-question-text {
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        pointer-events: none;
+    }
+
+    .service-faq-answer-text {
+        position: relative;
+        opacity: 0;
+        transform: none !important;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        height: 0;
+        overflow: hidden;
+    }
+
+    .service-faq-card.is-open .service-faq-answer-text {
+        opacity: 1;
+        pointer-events: auto;
+        height: auto;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+
+    .service-faq-section {
+        padding: 60px 20px;
+    }
+
+    .service-faq-card {
+        padding: 24px;
+        min-height: 180px;
+    }
+
+    .service-faq-text-container {
+        padding-bottom: 30px;
+    }
+
+    .service-faq-icon-btn {
+        bottom: 24px;
+        right: 24px;
+    }
+}
