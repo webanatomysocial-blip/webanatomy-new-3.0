@@ -9,6 +9,15 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "@/css/ServiceComponentsCss/InnerService/socialMediaPage.css";
 
+const socialMediaMarquee = [
+    "Social Media Management Services",
+    "Social Media Management Services",
+    "Social Media Management Services",
+    "Social Media Management Services",
+];
+
+
+
 const servicesInfo = [
     {
         id: 1,
@@ -126,38 +135,50 @@ const processInfo = [
 const FAQ_DATA = [
     {
         id: 1,
-        question: "What services does Web Anatomy offer?",
-        answer: "We offer product engineering, experience design, brand identity and digital marketing, everything a business needs to build, grow and be taken seriously in the digital world.",
+        question: "Why does my business need social media management?",
+        answer: "Professional social media management helps increase brand visibility, engage customers, generate leads, and build long-term trust with your audience",
         defaultOpen: false,
     },
     {
         id: 2,
-        question: "How long does a typical project take?",
-        answer: "It depends on the scope. A website typically takes 6 to 10 weeks. A full SaaS product or web application can take anywhere from 12 to 20 weeks. We always define timelines clearly before any work begins.",
+        question: "Which social media platforms do you manage?",
+        answer: "We manage Instagram, Facebook, LinkedIn, X, YouTube, Pinterest, and other platforms based on your business requirements.",
         defaultOpen: true, // always open on load / refresh as requested
     },
     {
         id: 3,
-        question: "Do you work with startups and small businesses?",
-        answer: "We work with businesses at every stage, from early-stage startups building their first product to established companies scaling their digital presence. What matters to us is ambition, not size.",
+        question: "How often will you post content?",
+        answer: "Posting frequency depends on your selected package and marketing goals. We create a customized publishing schedule for every client.",
         defaultOpen: false,
     },
     {
         id: 4,
-        question: "Which platforms do you manage for social media and marketing?",
-        answer: "We manage campaigns and content across Google, Meta, Instagram, LinkedIn and beyond, always as part of a unified strategy built around your specific business goals.",
+        question: "Do you create the content?",
+        answer: "Yes. We handle content planning, copywriting, graphic design, video creation, and scheduling.",
         defaultOpen: false,
     },
     {
         id: 5,
-        question: "How do you measure performance?",
-        answer: "Every engagement is tied to real business outcomes, traffic, leads, conversion rates and revenue. We report clearly and consistently, so you always know exactly what the work is delivering.",
+        question: "Can you manage paid social media campaigns?",
+        answer: "Yes. We create, monitor, and optimize paid advertising campaigns to improve reach, engagement, and lead generation.",
         defaultOpen: false,
     },
     {
         id: 6,
-        question: "Can Web Anatomy customise a strategy for my business?",
-        answer: "Every client we work with gets a strategy built specifically for them. We do not apply templates; we ask the right questions first and build from there.",
+        question: "How do you measure success?",
+        answer: "We evaluate performance using key metrics such as reach, engagement, impressions, follower growth, website traffic, leads, and return on investment.",
+        defaultOpen: false,
+    },
+    {
+        id: 7,
+        question: "Do you manage social media for B2B companies?",
+        answer: "Yes. We create platform-specific social media strategies for B2B businesses, with a strong focus on LinkedIn marketing, thought leadership content, industry engagement, and lead generation.",
+        defaultOpen: false,
+    },
+    {
+        id: 8,
+        question: "What industries do you work with?",
+        answer: "We manage social media for businesses across manufacturing, real estate, healthcare, education, retail, technology, hospitality, professional services, and many other industries.",
         defaultOpen: false,
     },
 ];
@@ -165,9 +186,14 @@ export default function socialmedia() {
     return (
         <div className="smm-page">
             <Header />
-            <InnerServiceBanner />
+            <InnerServiceBanner
+    video="/videos/innerservicevideos/innerservicebanner.mp4"
+    marquee={socialMediaMarquee}
+    text="We are UI/UX design experts focused on the user experience by incorporating research and user-centric innovations."
+    showArrow={true}
+/>
             <InnerServiceAbout heading={"Grow Your Brand with Strategic Social Media Management"} content={"Build meaningful connections with your audience through professionally managed social media campaigns. Our social media management services help businesses strengthen their online presence, increase engagement, generate qualified leads, and create lasting customer relationships. From planning and content creation to community management and performance reporting, we handle every aspect of your social media marketing so you can focus on growing your business."} />
-            <InnerServiceServices servicesData={servicesInfo} />
+            <InnerServiceServices servicesData={servicesInfo} subtitle="Our Social Media Management Services" />
             <OurProcess processSteps={processInfo} showImages={false} />
             <InnerServiceFaq faqdata={FAQ_DATA} />
             <MultiImagesCTA

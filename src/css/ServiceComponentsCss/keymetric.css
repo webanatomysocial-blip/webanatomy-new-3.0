@@ -1,0 +1,47 @@
+.keymetric-con {
+    width: 100%;
+    display: flex;
+    background-color: white;
+    padding: 100px 75px;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    box-sizing: border-box;
+    height: auto;
+}
+
+/* LEFT SIDE - HEADING */
+
+.heading-keymetric-con {
+    display: flex;
+    width: 50%;
+    align-items: center;
+    gap: 10px;
+}
+
+/* RIGHT SIDE - LIST */
+
+.list-keymetric-con {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px 30px;
+}
+
+/* ICON + TEXT */
+
+.metric-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.metric-check {
+    color: black;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.metric-item p {
+    margin: 0;
+}
