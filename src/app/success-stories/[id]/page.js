@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react';
 import { worksMetadata } from '@/works/metadata';
 import WorkPageClient from './WorkPageClient';
+import { permanentRedirect } from 'next/navigation';
 
 export function generateStaticParams() {
   const ids = new Set();
@@ -33,6 +34,8 @@ export async function generateMetadata({ params }) {
 
 export default async function WorkPage({ params }) {
   const { id } = await params;
+  // Old mixed-case URLs (/TheSase, /ToggleNow) move permanently to lowercase.
+  if (id !== id.toLowerCase()) permanentRedirect(`/success-stories/${id.toLowerCase()}`);
   return (
     <div style={{ color: "#000000", backgroundColor: "#ffffff", minHeight: "100vh" }}>
       <Suspense fallback={<div style={{ color: 'white', padding: '100px', textAlign: 'center' }}>Loading work case study...</div>}>

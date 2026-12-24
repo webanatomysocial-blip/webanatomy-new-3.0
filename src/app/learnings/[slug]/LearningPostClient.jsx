@@ -59,7 +59,8 @@ export default function LearningPostClient({ slug, initialPost = null }) {
 
   const sanitizedContent = (post.content || "")
     .replace(/&nbsp;/gi, " ")
-    .replace(/ /g, " ");
+    .replace(/ /g, " ")
+    .replace(/<(\/?)h1(\s|>)/gi, "<$1h2$2"); // page title is the only H1
 
   const content = <div dangerouslySetInnerHTML={{ __html: sanitizedContent }} />;
 

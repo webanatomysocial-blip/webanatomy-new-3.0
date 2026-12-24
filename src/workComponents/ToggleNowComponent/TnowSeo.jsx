@@ -6,7 +6,7 @@ const TnowSeo = ({ tittle, para, src }) => {
   return (
     <section className="tnow-seo-section">
       <div className="tnow-seo-content">
-        <h1 className="head-text ">{tittle}</h1>
+        <h2 className="head-text ">{tittle}</h2>
         <p className="paragraph-text">{para}</p>
       </div>
       <div className="tnow-seo-image-container">

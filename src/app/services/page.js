@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/services" },
   title: "Best Digital Marketing Services in Hyderabad | Web Anatomy",
   description:
     "Reimagine Your World In Digital With Web Anatomy. We offer all top Digital Marketing Services like search engine marketing, social media marketing etc",

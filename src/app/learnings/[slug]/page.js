@@ -33,6 +33,7 @@ export async function generateMetadata({ params }) {
   if (!post) return { title: "Learning | Webanatomy" };
   return {
     title: post.title,
+    alternates: { canonical: `/learnings/${slug}` },
     description: post.meta_description || post.excerpt || "",
   };
 }

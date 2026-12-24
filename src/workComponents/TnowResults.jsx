@@ -16,7 +16,7 @@ const TnowResults = ({ videoSrc, title, description, stats }) => {
       </div>
       <div className="tnow-results-overlap-container">
         <div className="tnow-results-content">
-          <h1 className="big-head-text">{title}</h1>
+          <h2 className="big-head-text">{title}</h2>
           <p className="paragraph-text">{description}</p>
         </div>
 

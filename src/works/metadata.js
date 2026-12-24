@@ -12,7 +12,7 @@ import nreCaseStudyCard from "../WorkImages/nre/card.webp";
 
 export const worksMetadata = [
   {
-    id: "ToggleNow",
+    id: "togglenow",
     title: "ToggleNow - Transforming ToggleNow’s Enterprise Digital Presence",
     category: "UI/UX",
     description: "ToggleNow is a comprehensive SaaS platform designed to streamline project management, team collaboration, and business automation.",
@@ -32,7 +32,7 @@ export const worksMetadata = [
     logoImage: null, // Add your logo import here
   },
   {
-    id: "TheSase",
+    id: "thesase",
     title: "TheSase - Transforming Project Management",
     category: "UI/UX",
     description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.",

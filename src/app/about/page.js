@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/about" },
   title: "About Web Anatomy | Web Design & Digital Solutions",
   description:
     "Learn about Web Anatomy, experts in web development, UI/UX design, branding, SEO, and digital marketing, helping businesses build impactful digital experiences.",

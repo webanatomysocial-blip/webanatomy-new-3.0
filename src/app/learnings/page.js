@@ -2,6 +2,7 @@ import React from "react";
 import LearningsSection from "@/components/BlogComponents/LearningsSection";
 
 export const metadata = {
+  alternates: { canonical: "/learnings" },
   title: "All Learnings | Web anatomy",
   description: "Read all the latest learnings, strategies, and news from Web anatomy.",
 };

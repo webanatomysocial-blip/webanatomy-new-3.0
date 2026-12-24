@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/careers" },
   title: "Careers at Web Anatomy | Join Our Creative Team",
   description:
     "Join Web Anatomy and build your career in web development, UI/UX, branding, SEO, digital marketing, content, and sales. Explore our current job openings.",

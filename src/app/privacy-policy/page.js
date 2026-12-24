@@ -1,4 +1,5 @@
 export const metadata = {
+  alternates: { canonical: "/privacy-policy" },
   title: "Privacy Policy | Web Anatomy Digital Solutions",
   description: "Learn how Web Anatomy collects, uses, stores, and protects your personal information. Read our Privacy Policy to understand your rights and our data practices.",
 };

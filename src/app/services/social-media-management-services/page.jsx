@@ -5,8 +5,6 @@ import InnerServiceServices from '@/components/ServiceComponents/InnerServiceCom
 import OurProcess from "@/components/HomeComponents/OurProcess";
 import InnerServiceFaq from '@/components/ServiceComponents/InnerServiceComponents/innerserviceFaq.jsx';
 import MultiImagesCTA from "@/components/MultiImagesCTA";
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
 import "@/css/ServiceComponentsCss/InnerService/socialMediaPage.css";
 
 const socialMediaMarquee = [
@@ -185,7 +183,6 @@ const FAQ_DATA = [
 export default function socialmedia() {
     return (
         <div className="smm-page">
-            <Header />
             <InnerServiceBanner
     video="/videos/innerservicevideos/innerservicebanner.mp4"
     marquee={socialMediaMarquee}
@@ -201,7 +198,6 @@ export default function socialmedia() {
                 heading={"Ready to Grow Your Social Presence?"}
                 para={"Ready to build a social media presence that actually converts? Web Anatomy's team manages everything from strategy and creative content to community management, paid campaigns, and performance reporting, so you can focus on running your business. Contact us today for a free social media audit and discover how we can help your brand build, engage, and grow online."}
             />
-            <Footer />
         </div>
     );
 }
